@@ -56,7 +56,12 @@ npm run index           # 原本（data/qa）・用語集を書き換えたら�
 npm run typecheck && npx expo lint
 npm run web:build && npm run web:serve   # web 版を http://localhost:8081 で動かす
 
-# Linux/Mac で同じモデル・設定を試す
+# PC（Windows/Linux/Mac）で、アプリと同じ検索・要点選びを試す（src/rag/rag.ts をそのまま使う）
+npm run ask -- "道に迷った" "雨で寒い"   # 質問なしなら決まった質問を一通り
+npm run ask -- --no-llm "クマ"          # 検索だけ（速い）
+npm run ask -- --json out.json "…"     # 結果を JSON にも書き出す
+
+# 比較用の古いスクリプト（原本を QA にする前の検索のまま。今のアプリとは結果がずれる）
 node scripts/eval-hybrid.mjs     # 原文の要点＋あわせて確認
 node scripts/eval-models.mjs <model.gguf> <出力.json> [プロンプト.json]   # LLM・プロンプトの比較
 node scripts/eval-cite.mjs       # 作り話の行を出典の点数で見分けられるか

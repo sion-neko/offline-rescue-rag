@@ -42,6 +42,7 @@
     "models": "bash scripts/download-models.sh",
     "index": "node scripts/build-index.mjs",
     "eval": "node scripts/eval-rag.mjs",
+    "ask": "node scripts/ask.mjs",
     "web:build": "expo export --platform web",
     "web:serve": "node scripts/serve-web.mjs",
     "typecheck": "tsc --noEmit",
