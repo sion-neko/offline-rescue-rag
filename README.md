@@ -5,7 +5,7 @@
 
 ## 設計の決定
 
-`docs/adr/` に ADR（なぜそう決めたか）をまとめている。
+`docs/adr/` に ADR（なぜそう決めたか）をまとめている。まだ決めていないことと、そのとき出た案は `docs/open-questions.md`。
 
 ## 画面
 
@@ -60,6 +60,7 @@ npm run web:build && npm run web:serve   # web 版を http://localhost:8081 で�
 npm run ask -- "道に迷った" "雨で寒い"   # 質問なしなら決まった質問を一通り
 npm run ask -- --no-llm "クマ"          # 検索だけ（速い）
 npm run ask -- --json out.json "…"     # 結果を JSON にも書き出す
+npm run playground                      # ブラウザで LLM と会話する（http://localhost:8082）
 
 # 比較用の古いスクリプト（原本を QA にする前の検索のまま。今のアプリとは結果がずれる）
 node scripts/eval-hybrid.mjs     # 原文の要点＋あわせて確認

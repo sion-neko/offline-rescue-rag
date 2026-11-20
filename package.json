@@ -43,6 +43,7 @@
     "index": "node scripts/build-index.mjs",
     "eval": "node scripts/eval-rag.mjs",
     "ask": "node scripts/ask.mjs",
+    "playground": "node scripts/playground.mjs",
     "web:build": "expo export --platform web",
     "web:serve": "node scripts/serve-web.mjs",
     "typecheck": "tsc --noEmit",
