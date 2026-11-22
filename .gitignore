@@ -50,3 +50,6 @@ yarn-error.*
 
 # 作業用の一時ファイル
 /_scratch/
+
+# 原本の出典の控え（PDF・HTML）。転載禁止の資料があるので git に入れない。台帳は docs/sources.md
+/sources-raw/

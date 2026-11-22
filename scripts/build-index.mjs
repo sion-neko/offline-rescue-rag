@@ -105,7 +105,8 @@ for (const c of chunks) {
     .map((r) => r.id);
 }
 
-const out = { embedModel: config.embedModel, dim: chunks[0].vector.length, chunks, glossary };
+// 原本が空のとき（書き直し中）も、テーブルを作れるように次元はモデルから取る
+const out = { embedModel: config.embedModel, dim: model.embeddingVectorSize, chunks, glossary };
 writeFileSync(root + "assets/rag/index.json", JSON.stringify(out));
 console.log(`wrote ${chunks.length} chunks, ${chunks.reduce((s, c) => s + c.sentences.length, 0)} sentences, ${glossary.length} terms, dim=${out.dim}`);
 for (const c of chunks) console.log(`  ${c.title} → ${c.related.map((id) => chunks.find((o) => o.id === id).title).join(" / ")}`);
