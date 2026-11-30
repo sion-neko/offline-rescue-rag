@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原本 QA 一覧</title>
+<style>
+:root { --bg:#fafaf8; --card:#fff; --fg:#1d1d1b; --sub:#6b6b66; --line:#e3e2dc; --ban-bg:#fdecea; --ban-fg:#a3261b; --chip:#f0efe9; --link:#2f5fa7; }
+@media (prefers-color-scheme: dark) { :root { --bg:#18181a; --card:#222225; --fg:#ecebe6; --sub:#a09f99; --line:#36363a; --ban-bg:#3a2220; --ban-fg:#ff9b8f; --chip:#2e2e32; --link:#8db4f0; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.7 system-ui, "Hiragino Sans", "Yu Gothic UI", sans-serif; }
+main { max-width:760px; margin:0 auto; padding:24px 16px 80px; }
+h1 { font-size:22px; margin:0 0 4px; }
+.meta { color:var(--sub); font-size:13px; margin:0 0 20px; }
+nav { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin-bottom:28px; }
+nav div { margin:4px 0; }
+nav b { display:inline-block; min-width:6em; font-size:13px; color:var(--sub); }
+nav a { margin-right:12px; white-space:nowrap; }
+a { color:var(--link); text-decoration:none; }
+a:hover { text-decoration:underline; }
+h2 { font-size:15px; color:var(--sub); border-bottom:1px solid var(--line); padding-bottom:4px; margin:32px 0 12px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin-bottom:14px; scroll-margin-top:12px; }
+article:target { outline:2px solid var(--link); }
+h3 { font-size:17px; margin:0 0 6px; }
+.aliases { margin:0 0 8px; display:flex; flex-wrap:wrap; gap:4px; }
+.aliases span { background:var(--chip); color:var(--sub); font-size:12px; border-radius:99px; padding:1px 9px; }
+ol { margin:0 0 10px; padding-left:1.6em; }
+li { padding:2px 4px; border-radius:4px; }
+li.ban { background:var(--ban-bg); color:var(--ban-fg); font-weight:600; }
+dl { display:grid; grid-template-columns:3em 1fr; gap:2px 8px; margin:0; font-size:13px; color:var(--sub); }
+dt { font-weight:600; } dd { margin:0; }
+.src { display:block; } .src.missing { color:var(--ban-fg); }
+</style>
+</head>
+<body>
+<main>
+<h1>原本 QA 一覧</h1>
+<p class="meta">data/qa/*.md から自動で作った確認用のページ（16 QA・70 行）。直すときは md を直して <code>npm run qa-html</code>。赤い行は禁止。</p>
+<nav><div><b>道・天気</b><a href="#q-0">道に迷った</a><a href="#q-3">暗くなってきた</a><a href="#q-10">雷が鳴っている</a><a href="#q-13">川が増水して渡れない</a><a href="#q-14">天気が悪くなってきた</a></div><div><b>通報・連絡</b><a href="#q-1">救助を呼びたい</a><a href="#q-2">スマホの電池が少ない</a><a href="#q-12">ヘリの音が聞こえた</a></div><div><b>けが・体調</b><a href="#q-4">滑落してけがをした</a><a href="#q-5">血が止まらない</a><a href="#q-6">足首をひねった</a><a href="#q-7">倒れて意識がない</a><a href="#q-8">寒くて震えが止まらない</a><a href="#q-9">暑くて具合が悪い</a></div><div><b>動物</b><a href="#q-11">クマに会った</a><a href="#q-15">ハチに刺された</a></div></nav>
+<h2>道・天気</h2>
+<article id="q-0">
+  <h3>道に迷った</h3>
+  <p class="aliases"><span>道が分からなくなった</span><span>迷子になった</span><span>登山道を外れた</span><span>帰り道が分からない</span><span>下山ルートが分からない</span></p>
+  <ol><li class="ban">むやみに歩き回ってはいけない。</li><li>まず立ち止まって、落ち着く。</li><li>地図・コンパス・スマホの GPS で、今いる場所を確かめる。</li><li>今いる場所が分かったら、確実に分かるところまで来た道を引き返す。</li><li>赤いテープや石積み（ケルン）は、登山道の印とは限らない。</li><li>今いる場所が分からなければ、見通しのよい場所へ移る。</li><li>自分たちで解決できなければ、安全な場所で止まり、救助を呼ぶ。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-1">救助を呼びたい</a>、<a href="#q-3">暗くなってきた</a>、<a href="#q-2">スマホの電池が少ない</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/2023safetycardnatu.pdf" target="_blank" rel="noopener"><b>S01</b> 山岳遭難セーフティーカード（夏山）2023 年版</a><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/handbook2026.pdf" target="_blank" rel="noopener"><b>S02</b> 安全登山ハンドブック 2026</a><a class="src" href="https://www.pref.tochigi.lg.jp/keisatu/n15/info/tozan-sounan.html" target="_blank" rel="noopener"><b>S03</b> 栃木県警「遭難した! 助かるためにどうする?」</a><a class="src" href="https://www.pref.ehime.jp/uploaded/attachment/121891.pdf" target="_blank" rel="noopener"><b>S07</b> 愛媛県警「夏期における水難事故・山岳遭難の防止」（令和 5 年）</a></dd>
+  </dl>
+</article>
+<article id="q-3">
+  <h3>暗くなってきた</h3>
+  <p class="aliases"><span>日が暮れる</span><span>日没が近い</span><span>もうすぐ暗くなる</span><span>夜になった</span><span>山で夜を明かすことになった</span></p>
+  <ol><li class="ban">暗くなったら、歩いて下山してはいけない。暗い中を下りるのはとても危ない。</li><li class="ban">ヘッドランプなどの明かりを頼りに下山してはいけない。</li><li>暗くなる前に、早めに救助を求める。</li><li>夜露や雨をしのげる場所で止まり、救助を待つ。</li><li>ツエルトなどの簡易シェルターがあれば、それに入って夜を過ごす。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-1">救助を呼びたい</a>、<a href="#q-8">寒くて震えが止まらない</a>、<a href="#q-2">スマホの電池が少ない</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/handbook2026.pdf" target="_blank" rel="noopener"><b>S02</b> 安全登山ハンドブック 2026</a><a class="src" href="https://www.pref.tochigi.lg.jp/keisatu/n15/info/tozan-sounan.html" target="_blank" rel="noopener"><b>S03</b> 栃木県警「遭難した! 助かるためにどうする?」</a><a class="src" href="https://www.pref.nagano.lg.jp/police/sangaku/documents/rescuefile6-r607.pdf" target="_blank" rel="noopener"><b>S06</b> 長野県警「山岳遭難の現場から Mountain Rescue File No.6」</a></dd>
+  </dl>
+</article>
+<article id="q-10">
+  <h3>雷が鳴っている</h3>
+  <p class="aliases"><span>雷が近い</span><span>雷が光った</span><span>ゴロゴロ鳴っている</span><span>落雷</span></p>
+  <ol><li class="ban">山頂や尾根にいてはいけない。高いところは雷が落ちやすい。</li><li class="ban">高い木の近くにいてはいけない。木の幹・枝・葉のどこからも 2m 以上離れる。</li><li class="ban">持ち物を体より高く上げてはいけない。</li><li>雷が聞こえたら、すぐに安全な場所へ移る。</li><li>山小屋などの建物や車があれば、その中に入る。</li><li>建物がなければ、くぼ地に身を寄せ、姿勢を低くする。</li><li>高い物のそばでは、てっぺんを 45 度以上の角度で見上げる範囲で、その物から 4m 以上離れたところにいる。</li><li>何人かでいるなら、離れて散らばる。</li><li>雷がやんで 20 分以上たってから動く。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-14">天気が悪くなってきた</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/handbook2026.pdf" target="_blank" rel="noopener"><b>S02</b> 安全登山ハンドブック 2026</a><a class="src" href="https://www.jma.go.jp/jma/kishou/know/toppuu/thunder4-3.html" target="_blank" rel="noopener"><b>S05</b> 気象庁「雷から身を守るには」</a></dd>
+  </dl>
+</article>
+<article id="q-13">
+  <h3>川が増水して渡れない</h3>
+  <p class="aliases"><span>沢が増水した</span><span>鉄砲水</span><span>川を渡りたい</span><span>大雨で川があふれている</span></p>
+  <ol><li class="ban">増水した川や沢を、無理に渡ってはいけない。</li><li>来た道を引き返す。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-14">天気が悪くなってきた</a>、<a href="#q-1">救助を呼びたい</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/handbook2026.pdf" target="_blank" rel="noopener"><b>S02</b> 安全登山ハンドブック 2026</a></dd>
+  </dl>
+</article>
+<article id="q-14">
+  <h3>天気が悪くなってきた</h3>
+  <p class="aliases"><span>天気が崩れた</span><span>大雨が降ってきた</span><span>風が強くなってきた</span><span>霧で前が見えない</span></p>
+  <ol><li>天気が悪くなったら、先に進んではいけない。</li><li>来た道を引き返す。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-10">雷が鳴っている</a>、<a href="#q-8">寒くて震えが止まらない</a>、<a href="#q-13">川が増水して渡れない</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/handbook2026.pdf" target="_blank" rel="noopener"><b>S02</b> 安全登山ハンドブック 2026</a><a class="src" href="https://www.pref.ehime.jp/uploaded/attachment/121891.pdf" target="_blank" rel="noopener"><b>S07</b> 愛媛県警「夏期における水難事故・山岳遭難の防止」（令和 5 年）</a></dd>
+  </dl>
+</article>
+<h2>通報・連絡</h2>
+<article id="q-1">
+  <h3>救助を呼びたい</h3>
+  <p class="aliases"><span>助けを呼びたい</span><span>遭難した</span><span>通報したい</span><span>110番</span><span>119番</span><span>どこに電話すればいい</span><span>電波が入らない</span><span>圏外で電話がつながらない</span></p>
+  <ol><li class="ban">無理をしてはいけない。暗くなる前に、早めに救助を求める。</li><li>110 番か 119 番に電話する。</li><li class="ban">電話がつながる場所を見つけたら、そこから動いてはいけない。数メートル動くだけでつながらなくなることがある。</li><li>スマホの GPS で緯度・経度が分かれば、それを伝える。</li><li>通報したら、救助の連絡のほかは電話を使わず、電池を残す。</li><li>その場で救助隊からの連絡を待ち、指示に従う。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-2">スマホの電池が少ない</a>、<a href="#q-12">ヘリの音が聞こえた</a>、<a href="#q-0">道に迷った</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/2023safetycardnatu.pdf" target="_blank" rel="noopener"><b>S01</b> 山岳遭難セーフティーカード（夏山）2023 年版</a><a class="src" href="https://www.pref.tochigi.lg.jp/keisatu/n15/info/tozan-sounan.html" target="_blank" rel="noopener"><b>S03</b> 栃木県警「遭難した! 助かるためにどうする?」</a><a class="src" href="https://www.pref.ehime.jp/uploaded/attachment/121891.pdf" target="_blank" rel="noopener"><b>S07</b> 愛媛県警「夏期における水難事故・山岳遭難の防止」（令和 5 年）</a></dd>
+  </dl>
+</article>
+<article id="q-2">
+  <h3>スマホの電池が少ない</h3>
+  <p class="aliases"><span>充電が切れそう</span><span>バッテリーが少ない</span><span>電池を節約したい</span></p>
+  <ol><li class="ban">救助の連絡のほかは、電話を使ってはいけない。</li><li>地図アプリを使うときは、機内モードにして電池を節約する。</li><li>予備のバッテリーがあれば、それで充電する。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-1">救助を呼びたい</a>、<a href="#q-0">道に迷った</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/handbook2026.pdf" target="_blank" rel="noopener"><b>S02</b> 安全登山ハンドブック 2026</a><a class="src" href="https://www.pref.tochigi.lg.jp/keisatu/n15/info/tozan-sounan.html" target="_blank" rel="noopener"><b>S03</b> 栃木県警「遭難した! 助かるためにどうする?」</a><a class="src" href="https://www.pref.ehime.jp/uploaded/attachment/121891.pdf" target="_blank" rel="noopener"><b>S07</b> 愛媛県警「夏期における水難事故・山岳遭難の防止」（令和 5 年）</a></dd>
+  </dl>
+</article>
+<article id="q-12">
+  <h3>ヘリの音が聞こえた</h3>
+  <p class="aliases"><span>ヘリコプターが来た</span><span>救助が来た</span><span>居場所を知らせたい</span><span>見つけてもらいたい</span></p>
+  <ol><li>尾根や、空がよく見える広い場所に出る。</li><li>目立つ色のタオルや上着を、大きく振る。</li><li>救助隊が近くに来たら、音や光で居場所を知らせる。</li><li class="ban">遭難していない人は、捜索中のヘリに手を振ってはいけない。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-1">救助を呼びたい</a></dd>
+    <dt>出典</dt><dd><a class="src" href="https://www.pref.tochigi.lg.jp/keisatu/n15/info/tozan-sounan.html" target="_blank" rel="noopener"><b>S03</b> 栃木県警「遭難した! 助かるためにどうする?」</a><a class="src" href="https://www.pref.ehime.jp/uploaded/attachment/121891.pdf" target="_blank" rel="noopener"><b>S07</b> 愛媛県警「夏期における水難事故・山岳遭難の防止」（令和 5 年）</a></dd>
+  </dl>
+</article>
+<h2>けが・体調</h2>
+<article id="q-4">
+  <h3>滑落してけがをした</h3>
+  <p class="aliases"><span>転落した</span><span>落ちてけがをした</span><span>転んでけがをした</span><span>けが人がいる</span><span>動けない</span></p>
+  <ol><li class="ban">無理をして歩いてはいけない。</li><li>けがの具合と、周りの様子を確かめる。</li><li>安全な場所へ移る。</li><li>けがの手当をする。</li><li>救助を求める。</li><li>救助を呼んだら、指示に従ってその場で待つ。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-5">血が止まらない</a>、<a href="#q-6">足首をひねった</a>、<a href="#q-1">救助を呼びたい</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/2023safetycardnatu.pdf" target="_blank" rel="noopener"><b>S01</b> 山岳遭難セーフティーカード（夏山）2023 年版</a><a class="src" href="https://www.pref.tochigi.lg.jp/keisatu/n15/info/tozan-sounan.html" target="_blank" rel="noopener"><b>S03</b> 栃木県警「遭難した! 助かるためにどうする?」</a></dd>
+  </dl>
+</article>
+<article id="q-5">
+  <h3>血が止まらない</h3>
+  <p class="aliases"><span>出血している</span><span>血が出ている</span><span>切った</span><span>大きな傷</span></p>
+  <ol><li>傷口を直接押さえて、血を止める。</li><li>救助を求める。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-4">滑落してけがをした</a>、<a href="#q-1">救助を呼びたい</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/2023safetycardnatu.pdf" target="_blank" rel="noopener"><b>S01</b> 山岳遭難セーフティーカード（夏山）2023 年版</a><a class="src" href="https://www.pref.tochigi.lg.jp/keisatu/n15/info/tozan-sounan.html" target="_blank" rel="noopener"><b>S03</b> 栃木県警「遭難した! 助かるためにどうする?」</a></dd>
+  </dl>
+</article>
+<article id="q-6">
+  <h3>足首をひねった</h3>
+  <p class="aliases"><span>捻挫した</span><span>足をくじいた</span><span>足が痛くて歩けない</span></p>
+  <ol><li class="ban">無理をして歩いてはいけない。</li><li>足首を固定する。</li><li>救助を求める。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-4">滑落してけがをした</a>、<a href="#q-1">救助を呼びたい</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/2023safetycardnatu.pdf" target="_blank" rel="noopener"><b>S01</b> 山岳遭難セーフティーカード（夏山）2023 年版</a><a class="src" href="https://www.pref.tochigi.lg.jp/keisatu/n15/info/tozan-sounan.html" target="_blank" rel="noopener"><b>S03</b> 栃木県警「遭難した! 助かるためにどうする?」</a></dd>
+  </dl>
+</article>
+<article id="q-7">
+  <h3>倒れて意識がない</h3>
+  <p class="aliases"><span>意識がない</span><span>呼びかけても反応がない</span><span>息をしていない</span><span>心肺蘇生</span></p>
+  <ol><li>119 番に電話して、救助を求める。</li><li>胸の真ん中を、約 5cm 沈むまで、1 分間に 100〜120 回の速さで押し続ける（胸骨圧迫）。</li><li>人工呼吸ができるなら、30 回押すごとに 2 回息を吹き込む。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-1">救助を呼びたい</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/2023safetycardnatu.pdf" target="_blank" rel="noopener"><b>S01</b> 山岳遭難セーフティーカード（夏山）2023 年版</a></dd>
+  </dl>
+</article>
+<article id="q-8">
+  <h3>寒くて震えが止まらない</h3>
+  <p class="aliases"><span>低体温症</span><span>体が冷えた</span><span>雨で濡れて寒い</span><span>寒い</span></p>
+  <ol><li>夏でも、雨や風で体が冷えると低体温症になる。震えているうちに手当てする。</li><li>雨や風の当たらない、暖かい場所へ移る。</li><li>濡れた服を、乾いた服に着替える。</li><li>温かい飲み物を飲む。</li><li>行動食を食べる。</li><li>ツエルトや寝袋があれば、それで体を包む。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-3">暗くなってきた</a>、<a href="#q-14">天気が悪くなってきた</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/2023safetycardnatu.pdf" target="_blank" rel="noopener"><b>S01</b> 山岳遭難セーフティーカード（夏山）2023 年版</a><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/handbook2026.pdf" target="_blank" rel="noopener"><b>S02</b> 安全登山ハンドブック 2026</a></dd>
+  </dl>
+</article>
+<article id="q-9">
+  <h3>暑くて具合が悪い</h3>
+  <p class="aliases"><span>熱中症</span><span>暑くてふらふらする</span><span>頭が痛くて吐き気がする</span><span>脱水</span></p>
+  <ol><li>日陰で、風通しのよい場所へ移る。</li><li>上半身を少し起こして寝かせる。</li><li>濡れたタオルで体を冷やす。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-1">救助を呼びたい</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/2023safetycardnatu.pdf" target="_blank" rel="noopener"><b>S01</b> 山岳遭難セーフティーカード（夏山）2023 年版</a><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/handbook2026.pdf" target="_blank" rel="noopener"><b>S02</b> 安全登山ハンドブック 2026</a></dd>
+  </dl>
+</article>
+<h2>動物</h2>
+<article id="q-11">
+  <h3>クマに会った</h3>
+  <p class="aliases"><span>クマがいる</span><span>クマを見た</span><span>クマが近づいてきた</span><span>クマに襲われた</span></p>
+  <ol><li class="ban">走って逃げてはいけない。</li><li class="ban">大声を出したり、急に動いたりしてはいけない。</li><li class="ban">子グマに近づいてはいけない。近くに母グマがいることが多い。</li><li>まず落ち着く。</li><li>クマがこちらに気づいていなければ、静かにその場を離れる。</li><li>クマが向かってきたら、クマを見たまま、ゆっくり後ろに下がる。</li><li>クマよけスプレーを持っていれば、5m くらいまで引きつけて、クマの顔に向けて吹きかける。</li><li>襲われたら、うつ伏せになり、両腕で顔と頭を守る。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-1">救助を呼びたい</a></dd>
+    <dt>出典</dt><dd><a class="src" href="https://www.env.go.jp/nature/choju/docs/docs5-4a/pdfs/chpt3.pdf" target="_blank" rel="noopener"><b>S04</b> 環境省「クマ類の出没対応マニュアル －改定版－」第 III 章 クマ類に遭遇した際にとるべき行動</a></dd>
+  </dl>
+</article>
+<article id="q-15">
+  <h3>ハチに刺された</h3>
+  <p class="aliases"><span>スズメバチに刺された</span><span>虫に刺された</span></p>
+  <ol><li>刺されたところを水で洗い、冷やす。</li></ol>
+  <dl>
+    <dt>関連</dt><dd><a href="#q-1">救助を呼びたい</a></dd>
+    <dt>出典</dt><dd><a class="src" href="http://www.jpnsport.go.jp/tozan/publication_movie/publication/m7rhmn00000007qw-att/handbook2026.pdf" target="_blank" rel="noopener"><b>S02</b> 安全登山ハンドブック 2026</a></dd>
+  </dl>
+</article>
+</main>
+</body>
+</html>

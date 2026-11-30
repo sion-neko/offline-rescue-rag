@@ -12,6 +12,8 @@ export type Chunk = {
   /** 答えの行（1 行 = 1 つの指示、やる順） */
   sentences: string[];
   sentenceVectors: number[][];
+  /** 出典（docs/sources.md の番号） */
+  sources: string[];
   /** 関連する資料の id */
   related: string[];
   /** 質問＋答えのベクトル（関連する資料を自動で選ぶときに使う） */
