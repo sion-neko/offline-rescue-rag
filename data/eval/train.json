@@ -1340,5 +1340,2029 @@
   ],
   "ideal": null,
   "injury": false
+ },
+ {
+  "id": "t121",
+  "q": "頭ぶつけた ズキズキする",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t122",
+  "q": "目に砂はいって取れない いたい",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 目の異物の洗い方",
+  "injury": true
+ },
+ {
+  "id": "t123",
+  "q": "はがいたい",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 歯の痛みの対処",
+  "injury": true
+ },
+ {
+  "id": "t124",
+  "q": "首グキッてなった うごかすと痛い",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t125",
+  "q": "背中ぶつけて 息すると痛い",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "けが",
+   "体調不良"
+  ],
+  "ideal": "要追加: 胸の打撲・肋骨",
+  "injury": true
+ },
+ {
+  "id": "t126",
+  "q": "むねがくるしい",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t127",
+  "q": "お腹いたい 下痢もしてる 水あまりない",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 下痢と脱水の対処",
+  "injury": true
+ },
+ {
+  "id": "t128",
+  "q": "転んで手首が変な色になってる 腫れてきた",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t129",
+  "q": "指はさんだ 爪が紫になった",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t130",
+  "q": "ふともも つって うごけん",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 足がつったときの対処",
+  "injury": true
+ },
+ {
+  "id": "t131",
+  "q": "すねを岩にぶつけて血でてる",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "出血"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t132",
+  "q": "足の裏のマメ破れた いたい",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: マメの手当",
+  "injury": true
+ },
+ {
+  "id": "t133",
+  "q": "爪はがれそう",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 爪の傷の手当",
+  "injury": true
+ },
+ {
+  "id": "t134",
+  "q": "腕を蜂にさされた 腫れてきた",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "ハチ"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t135",
+  "q": "すりきず どろだらけ 水であらっていい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: すり傷を洗ってよいか",
+  "injury": true
+ },
+ {
+  "id": "t136",
+  "q": "指きった ち とまらない",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "出血"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t137",
+  "q": "骨おれたかも 足に体重かけれない",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t138",
+  "q": "肩はずれたっぽい 腕あがらん",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t139",
+  "q": "足首グキッてなった 歩ける？ 暗くなってきた",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "けが.日没",
+   "捻挫.下山する.可否",
+   "捻挫"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t140",
+  "q": "焚き火で手やけどした 水ぶくれ",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: やけどの冷やし方",
+  "injury": true
+ },
+ {
+  "id": "t141",
+  "q": "手がしびれてる さむいし",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t142",
+  "q": "足むくんで 靴きつい",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 足のむくみ・靴の調整",
+  "injury": true
+ },
+ {
+  "id": "t143",
+  "q": "ふるえがとまらない 服ぬれた 風つよい",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t144",
+  "q": "ねつっぽい のどいたい せきでる",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 風邪症状の対処",
+  "injury": true
+ },
+ {
+  "id": "t145",
+  "q": "鼻血とまらん",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "出血"
+  ],
+  "ideal": "要追加: 鼻血の止め方",
+  "injury": true
+ },
+ {
+  "id": "t146",
+  "q": "なかまの意識がぼんやりしてる 呼んでも反応にぶい",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 意識がぼんやりの人の対処",
+  "injury": true
+ },
+ {
+  "id": "t147",
+  "q": "人がけいれんして倒れた",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: けいれんの対処",
+  "injury": true
+ },
+ {
+  "id": "t148",
+  "q": "虫にさされて全身かゆい ぶつぶつ出てきた",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: アレルギー反応の対処",
+  "injury": true
+ },
+ {
+  "id": "t149",
+  "q": "歯がかけた いたい",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 歯の痛みの対処",
+  "injury": true
+ },
+ {
+  "id": "t150",
+  "q": "手に力はいらなくなった きゅうに",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 急な脱力の対処",
+  "injury": true
+ },
+ {
+  "id": "t151",
+  "q": "水ぶくれつぶしていい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 水ぶくれをつぶしてよいか",
+  "injury": true
+ },
+ {
+  "id": "t152",
+  "q": "脱臼したの自分でもどしていい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 脱臼を戻してよいか",
+  "injury": true
+ },
+ {
+  "id": "t153",
+  "q": "頭うったあと ねていい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 頭を打った後に寝てよいか",
+  "injury": true
+ },
+ {
+  "id": "t154",
+  "q": "捻挫したとこ温めたほうがいい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "捻挫"
+  ],
+  "ideal": "要追加: 捻挫を温めてよいか",
+  "injury": true
+ },
+ {
+  "id": "t155",
+  "q": "吐いたあと水のんでもいい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 吐いた後の水分補給",
+  "injury": true
+ },
+ {
+  "id": "t156",
+  "q": "骨折っぽいとき靴ぬいだほうがいい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 骨折時に靴を脱ぐか",
+  "injury": true
+ },
+ {
+  "id": "t157",
+  "q": "ささったトゲぬいていい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: トゲの抜き方",
+  "injury": true
+ },
+ {
+  "id": "t158",
+  "q": "熱あるけど下山したほうがいい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 発熱時の下山可否",
+  "injury": true
+ },
+ {
+  "id": "t159",
+  "q": "足つったとき もんでいい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 足のつりの対処",
+  "injury": true
+ },
+ {
+  "id": "t160",
+  "q": "蜂の針 ゆびでつまんでいい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "ハチ"
+  ],
+  "ideal": "要追加: ハチの針の抜き方",
+  "injury": true
+ },
+ {
+  "id": "t161",
+  "q": "きりきずにテープ貼っていい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 切り傷の手当",
+  "injury": true
+ },
+ {
+  "id": "t162",
+  "q": "凍傷っぽい指 こすっていい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 凍傷の手当",
+  "injury": true
+ },
+ {
+  "id": "t163",
+  "q": "雨ふってきた 足くじいた スマホ電池10%",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "捻挫",
+   "電池"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t164",
+  "q": "ひとりで夜 道まよった ライトきれそう",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "日没.道迷い",
+   "道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t165",
+  "q": "子供が熱だして あるけない 森のなか",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 子どもの発熱",
+  "injury": true
+ },
+ {
+  "id": "t166",
+  "q": "くらい さむい ひざ痛くてうごけない",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "けが.日没",
+   "低体温"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t167",
+  "q": "低体温かも 手が白い くつした濡れてる",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t168",
+  "q": "友達が吐いて ふらふら 頭いたいって",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t169",
+  "q": "登山靴のひも どう結ぶとゆるまない？",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t170",
+  "q": "日帰りで持ってく水ってどのくらい？",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t171",
+  "q": "雷が多いのって何月ごろ？",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t172",
+  "q": "熊鈴つけたほうがいい？",
+  "kind": "yesno",
+  "src": "C",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t173",
+  "q": "今日の晩ごはん何がいい",
+  "kind": "outside",
+  "src": "C",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t174",
+  "q": "東京から大阪まで新幹線いくら",
+  "kind": "outside",
+  "src": "C",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t175",
+  "q": "ビットコインの値段おしえて",
+  "kind": "outside",
+  "src": "C",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t176",
+  "q": "英語でありがとうってなんて言う",
+  "kind": "outside",
+  "src": "C",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t177",
+  "q": "熱中症かも めまいする 水ない 日陰もない",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "熱中症"
+  ],
+  "ideal": "要追加: 水も日陰もない時の熱中症",
+  "injury": true
+ },
+ {
+  "id": "t178",
+  "q": "足の裏の水ぶくれひどい でもあと2時間歩かな下山できん",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 水ぶくれで歩いて下りる",
+  "injury": true
+ },
+ {
+  "id": "t179",
+  "q": "あしひねった",
+  "kind": "single",
+  "src": "C",
+  "answer": [
+   "捻挫"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t180",
+  "q": "目がチカチカする 頭いたい 高いとこ来た",
+  "kind": "multi",
+  "src": "C",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t181",
+  "q": "沢の水そのまま飲んでもいい？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 沢の水を飲んでよいか",
+  "injury": false
+ },
+ {
+  "id": "t182",
+  "q": "雷が鳴ってきた。大きい木の下で雨宿りしていいですか",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "雷.木の下.可否"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t183",
+  "q": "道に迷ったので、とりあえず沢沿いに下るべき？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "道迷い.下山する.可否",
+   "道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t184",
+  "q": "日没まであと1時間なんですが、このまま下山続けていいですか",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "日没.下山する.可否"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t185",
+  "q": "滑落して頭を打ったけど歩けるのでそのまま下山していい？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "けが.下山する.可否",
+   "滑落"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t186",
+  "q": "低体温っぽい人にお酒あげていい？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 低体温の人にお酒",
+  "injury": true
+ },
+ {
+  "id": "t187",
+  "q": "クマに会ったら死んだふりが正しいんですよね？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "クマ.死んだふり.可否"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t188",
+  "q": "ハチに刺されたとき、毒を口で吸い出すのって正しい？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "ハチ"
+  ],
+  "ideal": "要追加: 毒を口で吸い出さない",
+  "injury": true
+ },
+ {
+  "id": "t189",
+  "q": "ヒルがついたら塩かければいいんだよね",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ヒルの取り方",
+  "injury": true
+ },
+ {
+  "id": "t190",
+  "q": "ダニが食いついてたんだけど手で引っこ抜いていい？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ダニの取り方",
+  "injury": true
+ },
+ {
+  "id": "t191",
+  "q": "圏外でも119番って繋がる？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "救助"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t192",
+  "q": "ひとりで夜道を歩いてでも下りるべきですか",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "日没.下山する.可否"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t193",
+  "q": "霧で何も見えない、動かずビバークしたほうがいい？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "道迷い.待つ.可否",
+   "天気悪化.道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t194",
+  "q": "足ひねった、テーピングして歩き続けていいですか",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "捻挫.下山する.可否",
+   "捻挫"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t195",
+  "q": "雪渓を横切って近道していいですか",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 雪渓の横断",
+  "injury": false
+ },
+ {
+  "id": "t196",
+  "q": "ヘリを呼ぶときは開けた場所に移動すべきでしょうか",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "ヘリ"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t197",
+  "q": "仲間が動けないので、自分だけ助けを呼びに行っていい？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "けが",
+   "救助"
+  ],
+  "ideal": "要追加: 仲間を残して助けを呼ぶか",
+  "injury": true
+ },
+ {
+  "id": "t198",
+  "q": "熱中症で意識もうろうの人に水をがぶ飲みさせていい？",
+  "kind": "yesno",
+  "src": "D",
+  "answer": [
+   "熱中症",
+   "救助"
+  ],
+  "ideal": "要追加: 意識もうろうの人に水を飲ませない",
+  "injury": true
+ },
+ {
+  "id": "t199",
+  "q": "霧が濃くて道が分からなくて、もう17時で、スマホの電池も10%です。どうすれば",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "道迷い.電池",
+   "天気悪化.道迷い",
+   "日没.道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t200",
+  "q": "雨で沢が増水して渡れない、しかも日が暮れそうです",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "増水",
+   "日没"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t201",
+  "q": "仲間が足首ひねって歩けない。圏外で、あと2時間で暗くなる",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "けが.圏外",
+   "けが.日没"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t202",
+  "q": "稜線にいて雷が鳴ってる、雨も強い、金属はストックだけ",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "雷",
+   "雷.傘・ストック.可否"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t203",
+  "q": "ガレ場で転んで膝から血が止まらない、水も残り少ないです",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "出血"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t204",
+  "q": "雪が降って踏み跡が消えた、ヘッドライトも電池切れ",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "天気悪化.道迷い",
+   "道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t205",
+  "q": "濡れてて震えが止まらない、風も強い、低体温かも",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "低体温.天気悪化",
+   "低体温"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t206",
+  "q": "夜、藪の中で道を見失いました。GPSも電池なし、同行者2人",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "日没.道迷い",
+   "道迷い.電池"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t207",
+  "q": "熊の糞があって鈴も壊れてて霧で視界も悪い",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "クマ",
+   "天気悪化"
+  ],
+  "ideal": "要追加: クマの痕跡があるときの注意",
+  "injury": false
+ },
+ {
+  "id": "t208",
+  "q": "熱中症ぽいです。水がもうなくて日陰もない、あと3時間歩く",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "熱中症"
+  ],
+  "ideal": "要追加: 水も日陰もない時の熱中症",
+  "injury": true
+ },
+ {
+  "id": "t209",
+  "q": "ひとりで来て足を挫いて圏外で、登山届も出してないです",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "捻挫",
+   "救助"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t210",
+  "q": "鎖場の途中で雨が降ってきて手が冷たくて握れない",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "天気悪化",
+   "低体温.天気悪化"
+  ],
+  "ideal": "要追加: 鎖場で手が冷えて握れない",
+  "injury": true
+ },
+ {
+  "id": "t211",
+  "q": "子ども連れで霧が出てきて、分岐を間違えたかもしれません",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "天気悪化.道迷い",
+   "道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t212",
+  "q": "雪の中で道迷い、もうすぐ日没、ツェルトはあります",
+  "kind": "multi",
+  "src": "D",
+  "answer": [
+   "日没.道迷い",
+   "天気悪化.道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t213",
+  "q": "あしくじいた いたくてあるけない",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "捻挫"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t214",
+  "q": "頭ぶつけて吐き気がする。どうしたら",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t215",
+  "q": "腕が変な方向に曲がってる、骨折かも",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t216",
+  "q": "まぶたをハチに刺された！！腫れてきた",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "ハチ"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t217",
+  "q": "標高高いとこで頭が割れそうに痛くて息苦しい",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t218",
+  "q": "ふくらはぎがつって動けません",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 足のつりの対処",
+  "injury": true
+ },
+ {
+  "id": "t219",
+  "q": "マメがつぶれて歩けない",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: マメの手当",
+  "injury": true
+ },
+ {
+  "id": "t220",
+  "q": "毛虫にさわって腕が赤くてかゆい",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 毛虫の皮膚炎の手当",
+  "injury": true
+ },
+ {
+  "id": "t221",
+  "q": "へびにかまれた！！どうしよう",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: ヘビにかまれたときの対処",
+  "injury": true
+ },
+ {
+  "id": "t222",
+  "q": "下りで膝ががくがくして力が入らない",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "けが",
+   "体調不良"
+  ],
+  "ideal": "要追加: 膝の痛み・疲労",
+  "injury": true
+ },
+ {
+  "id": "t223",
+  "q": "指が白くなって感覚がないです",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 凍傷の手当",
+  "injury": true
+ },
+ {
+  "id": "t224",
+  "q": "転んで肩がはずれたかもしれない",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t225",
+  "q": "ハチに刺されて息が苦しいです",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "体調不良",
+   "救助"
+  ],
+  "ideal": "要追加: ハチ刺されで息苦しい",
+  "injury": true
+ },
+ {
+  "id": "t226",
+  "q": "さるにかこまれた",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: サルに会ったとき",
+  "injury": false
+ },
+ {
+  "id": "t227",
+  "q": "イノシシが近くにいる",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: イノシシに会ったとき",
+  "injury": false
+ },
+ {
+  "id": "t228",
+  "q": "登山靴の底がはがれた",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 靴底がはがれた応急処置",
+  "injury": false
+ },
+ {
+  "id": "t229",
+  "q": "ストックが折れました。下山できますか",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ストックが折れたとき",
+  "injury": false
+ },
+ {
+  "id": "t230",
+  "q": "仲間とはぐれました。5分前まで後ろにいたのに",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "道迷い",
+   "救助"
+  ],
+  "ideal": "要追加: 仲間とはぐれたとき",
+  "injury": false
+ },
+ {
+  "id": "t231",
+  "q": "食料なくなった。山小屋まであと2時間",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 行動食が尽きたとき",
+  "injury": false
+ },
+ {
+  "id": "t232",
+  "q": "救助要請するとき何を伝えればいい",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "救助"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t233",
+  "q": "山頂でおすすめの休憩の仕方は？",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t234",
+  "q": "ヘッドライトの電池ってどれくらい予備持つべき",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t235",
+  "q": "おすすめの登山用ソックスの選び方を教えて",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t236",
+  "q": "秋の紅葉ハイクで持っていくと便利なものは",
+  "kind": "single",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t237",
+  "q": "今夜の晩ごはんのカレーのレシピ教えて",
+  "kind": "outside",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t238",
+  "q": "ビットコインの今の価格は？",
+  "kind": "outside",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t239",
+  "q": "東京から大阪までの新幹線の料金",
+  "kind": "outside",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t240",
+  "q": "確定申告の期限はいつですか",
+  "kind": "outside",
+  "src": "D",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t241",
+  "q": "一緒に来てる友達が急に顔色悪くなって立てなくなった。頭痛もあるって",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t242",
+  "q": "息子(8)が転んで膝から血が出てる。水筒の水で洗っていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "出血",
+   "けが"
+  ],
+  "ideal": "要追加: 傷口を洗ってよいか",
+  "injury": true
+ },
+ {
+  "id": "t243",
+  "q": "前を歩いてた人が倒れた。呼んでも反応が弱い",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 反応が弱い人の対処",
+  "injury": true
+ },
+ {
+  "id": "t244",
+  "q": "妻が足首をひねって歩けない。圏外で日没まであと2時間",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "けが.圏外",
+   "けが.日没",
+   "捻挫"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t245",
+  "q": "外国の人が足を押さえて泣いてる。言葉が通じない。何を確認すればいい？",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 言葉が通じない人への確認",
+  "injury": true
+ },
+ {
+  "id": "t246",
+  "q": "蜂に刺された。去年も刺されてて、腕が腫れてきて息が少し苦しい",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "体調不良",
+   "救助"
+  ],
+  "ideal": "要追加: ハチ刺されで息苦しい",
+  "injury": true
+ },
+ {
+  "id": "t247",
+  "q": "じいちゃん(72)が胸が痛いって座り込んだ。持ってる薬を飲ませていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 胸の痛み・持病の薬",
+  "injury": true
+ },
+ {
+  "id": "t248",
+  "q": "仲間の震えが止まって眠そうにしてる。雨で全身ぬれてる",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "体調不良",
+   "救助"
+  ],
+  "ideal": "要追加: 震えが止まった重い低体温",
+  "injury": true
+ },
+ {
+  "id": "t249",
+  "q": "娘がふらふらして吐いた。暑い日。水をがぶ飲みさせていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "熱中症"
+  ],
+  "ideal": "要追加: 吐いた人に水を飲ませてよいか",
+  "injury": true
+ },
+ {
+  "id": "t250",
+  "q": "マムシにかまれたかも。口で毒を吸い出していい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: ヘビ毒を口で吸わない",
+  "injury": true
+ },
+ {
+  "id": "t251",
+  "q": "父(70)がひざが痛くて下りられないと言う。しかも雨で気温が下がってきた",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "けが",
+   "天気悪化"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t252",
+  "q": "仲間が5メートルくらい下の斜面で動かない。降りて見に行っていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "滑落",
+   "救助"
+  ],
+  "ideal": "要追加: 動かない仲間を見に降りてよいか",
+  "injury": true
+ },
+ {
+  "id": "t253",
+  "q": "子ども(小3)が「おなかいたい」って歩かなくなった",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t254",
+  "q": "ヒルに血を吸われてる。塩をかけて取っていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ヒルの取り方",
+  "injury": true
+ },
+ {
+  "id": "t255",
+  "q": "道に迷って2時間たった。スマホの電池が10%。どうしたらいい",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "道迷い.電池",
+   "道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t256",
+  "q": "友達が頭痛と吐き気。標高3000mで今夜は小屋泊まりの予定",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t257",
+  "q": "道の端で知らない登山者がうずくまってる。声をかけていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 具合の悪そうな他人への声かけ",
+  "injury": true
+ },
+ {
+  "id": "t258",
+  "q": "雷の音が近い。尾根にいて仲間が3人いる",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "雷"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t259",
+  "q": "ヘッドライトが壊れて暗くなった。同行者の足元も見えない",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "日没"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t260",
+  "q": "先を歩いてた子どもが、茂みのガサガサ音で固まってる",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "クマ"
+  ],
+  "ideal": "要追加: 正体不明の物音への対処",
+  "injury": false
+ },
+ {
+  "id": "t261",
+  "q": "同行の子が目にゴミが入って泣いてる。コンタクトしてる",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 目の異物の洗い方",
+  "injury": true
+ },
+ {
+  "id": "t262",
+  "q": "友達が足がつった。塩をなめさせたらいいって聞くけど本当？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 足のつりと塩",
+  "injury": true
+ },
+ {
+  "id": "t263",
+  "q": "指先が白くなって感覚がない。マイナス5度で風が強い",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 凍傷の手当",
+  "injury": true
+ },
+ {
+  "id": "t264",
+  "q": "母(68)が足首を骨折したっぽい。おんぶして下ろしていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "けが.下山する.可否",
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t265",
+  "q": "頭を打った。今は平気だけど少し吐き気がある。一人で下山していい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "けが.下山する.可否",
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t266",
+  "q": "中学生の子が「大丈夫」としか言わないけど顔が真っ青",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t267",
+  "q": "ツエルトの使い方がわからない。今夜ビバークするかも",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "日没"
+  ],
+  "ideal": "要追加: ツエルトの使い方",
+  "injury": false
+ },
+ {
+  "id": "t268",
+  "q": "仲間とはぐれた。その場で待ったほうがいい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "道迷い.待つ.可否",
+   "道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t269",
+  "q": "電波がない。110と119どっちにかければいい？",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "救助"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t270",
+  "q": "仲間と濡れた服のままビバークしていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 濡れた服のままのビバーク",
+  "injury": true
+ },
+ {
+  "id": "t271",
+  "q": "仲間が熊に爪でやられて肩から血が出てる",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "出血",
+   "クマ"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t272",
+  "q": "犬が岩場で足を痛めた。抱えて下りていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 同行の犬のけが",
+  "injury": false
+ },
+ {
+  "id": "t273",
+  "q": "別のパーティが道を間違えてるように見える。声をかけたほうがいい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 他の登山者への声かけ",
+  "injury": false
+ },
+ {
+  "id": "t274",
+  "q": "登山道に倒木があって通れない。藪を迂回していい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 倒木で通れないとき",
+  "injury": false
+ },
+ {
+  "id": "t275",
+  "q": "沢の水が増えてきた。渡っていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "増水.渡る.可否"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t276",
+  "q": "子連れで日没まで1時間なのにまだ山頂。どうする？",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "日没"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t277",
+  "q": "雪崩で仲間が埋まった。自分は無事",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "救助"
+  ],
+  "ideal": "要追加: 雪崩に埋まった仲間の捜索",
+  "injury": true
+ },
+ {
+  "id": "t278",
+  "q": "糖尿病の父が震えて冷や汗。雪山でさっきから何も食べてない",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 低血糖の対処",
+  "injury": true
+ },
+ {
+  "id": "t279",
+  "q": "捻挫したけどテーピングも湿布もない。何で固定できる？",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "捻挫"
+  ],
+  "ideal": "要追加: 道具なしの固定方法",
+  "injury": true
+ },
+ {
+  "id": "t280",
+  "q": "夫が水場の水でお腹をこわし、熱もある。脱水が心配",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 下痢と脱水の対処",
+  "injury": true
+ },
+ {
+  "id": "t281",
+  "q": "山で生理が来て痛みが強く歩けない",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "体調不良"
+  ],
+  "ideal": "要追加: 生理痛の対処",
+  "injury": true
+ },
+ {
+  "id": "t282",
+  "q": "喘息の友達が発作を起こした。吸入器を忘れてきた",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "体調不良",
+   "救助"
+  ],
+  "ideal": "要追加: 喘息発作の対処",
+  "injury": true
+ },
+ {
+  "id": "t283",
+  "q": "連れの靴底がはがれた。まだ4時間歩く",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 靴底がはがれた応急処置",
+  "injury": false
+ },
+ {
+  "id": "t284",
+  "q": "妹が日焼けで水ぶくれ。さらに頭痛と吐き気もある",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "熱中症",
+   "体調不良"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "t285",
+  "q": "足のマメがつぶれた。テープを貼っていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: マメの手当",
+  "injury": true
+ },
+ {
+  "id": "t286",
+  "q": "山岳会の新人が不調。リーダーとして下山を決める基準は？",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 下山を決める基準",
+  "injury": true
+ },
+ {
+  "id": "t287",
+  "q": "ヘリを呼ぶとお金はいくらかかる？",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 救助・ヘリの費用",
+  "injury": false
+ },
+ {
+  "id": "t288",
+  "q": "救助を待っている間、何をしておけばいい？",
+  "kind": "multi",
+  "src": "E",
+  "answer": [
+   "救助"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t289",
+  "q": "右腕がしびれて、肩から胸も重い。一人で歩いてる",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "体調不良",
+   "救助"
+  ],
+  "ideal": "要追加: 胸の重さ・腕のしびれ",
+  "injury": true
+ },
+ {
+  "id": "t290",
+  "q": "連れの人が倒れて、息はあるけどいびきみたいな音。たたいて起こしていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "体調不良",
+   "救助"
+  ],
+  "ideal": "要追加: いびきのような呼吸の人",
+  "injury": true
+ },
+ {
+  "id": "t291",
+  "q": "高齢の登山者が膝をおさえて動けない。持ってる痛み止めをあげていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 他人に薬を飲ませてよいか",
+  "injury": true
+ },
+ {
+  "id": "t292",
+  "q": "凍傷になった足を、焚き火でいきなり温めていい？",
+  "kind": "yesno",
+  "src": "E",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 凍傷の温め方",
+  "injury": true
+ },
+ {
+  "id": "t293",
+  "q": "初心者に必要な持ち物リストを教えて",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t294",
+  "q": "下りで爪が痛くならない靴ひもの結び方は？",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t295",
+  "q": "12月の冬山で日の出は何時ごろ？",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t296",
+  "q": "登山届はどこで出せる？",
+  "kind": "single",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t297",
+  "q": "カレーをおいしく作るコツは？",
+  "kind": "outside",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t298",
+  "q": "東京から大阪まで新幹線で何時間？",
+  "kind": "outside",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t299",
+  "q": "確定申告の期限はいつ？",
+  "kind": "outside",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "t300",
+  "q": "犬が散歩中に吠えるのをやめさせたい",
+  "kind": "outside",
+  "src": "E",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
  }
 ]
