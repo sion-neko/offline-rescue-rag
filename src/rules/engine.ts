@@ -7,7 +7,7 @@
 /** offtopic＝緊急でない話の印（「何月」「費用」「選び方」）。あれば、命に関わる困りごとがない限り該当なしにする */
 export type ConceptKind = 'situation' | 'condition' | 'action' | 'offtopic';
 
-export type Concept = { name: string; kind: ConceptKind; danger: number; /** この概念があれば、あるとみなす概念（「救助を待つ」→ 救助） */ implies: string[] };
+export type Concept = { name: string; kind: ConceptKind; danger: number; /** この概念があれば、あるとみなす概念（「救助を待つ」→ 救助） */ implies: string[]; /** 弱い語だけで拾ったときは、ここにある概念があれば取り下げる（「腕を蜂に刺されて腫れた」→ けがではなくハチ） */ yieldsTo: string[] };
 
 /** 辞書の 1 語（正規化ずみ）。concept が null の語は、誤爆を防ぐために先に食わせるだけの語 */
 export type Term = { text: string; concept: string | null; weight: number };
@@ -38,7 +38,8 @@ export type RulesData = {
   severeDanger: number;
 };
 
-export type Detected = { name: string; score: number; words: string[] };
+/** strong：強い語が 1 つでもあった */
+export type Detected = { name: string; score: number; words: string[]; strong: boolean };
 
 export type RouteResult = {
   question: string;
@@ -87,15 +88,18 @@ export function detect(text: string, data: RulesData): { concepts: Detected[]; n
       negated.push(t.text);
       continue;
     }
-    const d = found.get(t.concept) ?? { name: t.concept, score: 0, words: [] };
+    const d = found.get(t.concept) ?? { name: t.concept, score: 0, words: [], strong: false };
     d.score += t.weight;
+    if (t.weight >= 2) d.strong = true;
     d.words.push(t.text);
     found.set(t.concept, d);
   }
-  const concepts = [...found.values()].filter((d) => d.score >= data.threshold);
+  let concepts = [...found.values()].filter((d) => d.score >= data.threshold);
+  const names = new Set(concepts.map((c) => c.name));
+  concepts = concepts.filter((c) => c.strong || !(data.concepts[c.name]?.yieldsTo ?? []).some((y) => names.has(y)));
   for (const c of [...concepts]) {
     for (const name of data.concepts[c.name]?.implies ?? []) {
-      if (!concepts.some((x) => x.name === name)) concepts.push({ name, score: data.threshold, words: [`(${c.name})`] });
+      if (!concepts.some((x) => x.name === name)) concepts.push({ name, score: data.threshold, words: [`(${c.name})`], strong: c.strong });
     }
   }
   return { concepts, negated };
@@ -145,7 +149,7 @@ export function route(question: string, data: RulesData): RouteResult {
     .map((c) => c.name);
 
   const offtopic = concepts.some((c) => data.concepts[c.name]?.kind === 'offtopic');
-  const severe = situations.some((s) => data.concepts[s].danger >= data.severeDanger);
+  const severe = concepts.some((c) => c.strong && data.concepts[c.name].kind === 'situation' && data.concepts[c.name].danger >= data.severeDanger);
   if (offtopic && !severe) {
     return { question, normalized, intent, concepts, negated, replyId: data.noHitId, also: [], via: 'none', offtopic };
   }

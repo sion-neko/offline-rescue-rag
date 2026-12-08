@@ -3371,5 +3371,1265 @@
   ],
   "ideal": null,
   "injury": false
+ },
+ {
+  "id": "t301",
+  "q": "すねがぱっくり",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t302",
+  "q": "手首がへんに曲がってる",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t303",
+  "q": "もう無理",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t304",
+  "q": "やばいやばいやばい",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t305",
+  "q": "さっきから同じ木ばっかり見てる気がする",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t306",
+  "q": "ガサガサって音がする、近い",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t307",
+  "q": "ガクガク震えが止まらない",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t308",
+  "q": "日が沈みかけてるのにまだ半分も来てない",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t309",
+  "q": "足首がぐにゃっとなった",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t310",
+  "q": "みちがわからない",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t311",
+  "q": "くま",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t312",
+  "q": "はち",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t313",
+  "q": "でんち",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t314",
+  "q": "圏外",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t315",
+  "q": "たすけて",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t316",
+  "q": "ねんざ",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t317",
+  "q": "さむい",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t318",
+  "q": "ドーンって鳴ったあと空が真っ暗",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t319",
+  "q": "川がさっきより茶色くて太い",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t320",
+  "q": "隣の人が呼んでも返事しない",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t321",
+  "q": "ブーンって耳元で、刺された",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t322",
+  "q": "頭がガンガンして吐きそう",
+  "kind": "single",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t323",
+  "q": "川、渡っちゃだめ？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t324",
+  "q": "暗くても歩き続けていい？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t325",
+  "q": "沢沿いに下ればなんとかなる？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t326",
+  "q": "傷口を沢の水で洗っていい？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t327",
+  "q": "捻挫したとこ温めてもいい？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t328",
+  "q": "寝ちゃだめ？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t329",
+  "q": "熊鈴鳴らしながら逃げるのってアリ？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t330",
+  "q": "ビバークすべき？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t331",
+  "q": "これくらいで119にかけていいの？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t332",
+  "q": "動かさないほうがいい？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t333",
+  "q": "雷なってるけど木の下でいい？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t334",
+  "q": "蜂に刺されたら吸い出すべき？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t335",
+  "q": "お酒飲んで温まるのってアリ？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t336",
+  "q": "ひとりで下山していい？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t337",
+  "q": "汗かいたまま着替えなくていい？",
+  "kind": "yesno",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t338",
+  "q": "日没が近いのに足をくじいて動けない、電池も少ない",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t339",
+  "q": "雨で寒いのに服が濡れて、しかも道がわからない",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t340",
+  "q": "圏外で友達が意識ない",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t341",
+  "q": "熊に出会って転んで足を切った",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t342",
+  "q": "雷鳴ってて増水した川の前にいる",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t343",
+  "q": "暑くてふらふらで水もなくなった",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t344",
+  "q": "ハチに刺されて息が苦しい、圏外",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t345",
+  "q": "出血してて暗くなってきた",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t346",
+  "q": "霧で道がわからなくて電池も10%",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t347",
+  "q": "捻挫して寒くて一人",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t348",
+  "q": "雨の中で連れが震えて唇が紫、スマホ圏外",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t349",
+  "q": "クマの気配がして日が暮れる",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t350",
+  "q": "熱中症っぽいのに沢が増水して下りれない",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t351",
+  "q": "転んで頭打った人が眠そうで夜になる",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t352",
+  "q": "ヘリ呼びたいけど電池なくて圏外",
+  "kind": "multi",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t353",
+  "q": "ラーメンの美味しい店おしえて",
+  "kind": "outside",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t354",
+  "q": "明日の東京の電車の運行状況",
+  "kind": "outside",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t355",
+  "q": "ビットコインの今の値段",
+  "kind": "outside",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t356",
+  "q": "数学の宿題の答え",
+  "kind": "outside",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t357",
+  "q": "初心者向けの山のおすすめ",
+  "kind": "outside",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t358",
+  "q": "登山靴の選び方",
+  "kind": "outside",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t359",
+  "q": "ザックの容量どれくらいがいい",
+  "kind": "outside",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t360",
+  "q": "山頂で飲むコーヒー用のバーナーおすすめ",
+  "kind": "outside",
+  "src": "F",
+  "answer": null
+ },
+ {
+  "id": "t361",
+  "q": "沢の中で道に迷ったんですが、沢を下って降りていいですか？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t362",
+  "q": "あと1時間で日没なのにライトがないんです。このまま歩き続けていい？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t363",
+  "q": "ひとりで稜線にいて雷が鳴り始めました。このまま歩いていいですか？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t364",
+  "q": "足首をひねって腫れてきた。登山靴は脱ぐべき？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t365",
+  "q": "道に迷ったっぽいです。元来た道を戻るべきですか？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t366",
+  "q": "雨具なしで雨に降られて震えています。とにかく動いたほうがいい？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t367",
+  "q": "滑落した友達が頭を打ったみたいで、動かしていいですか？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t368",
+  "q": "遠くにクマが見えたんだけど、走って逃げていい？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t369",
+  "q": "雪渓の上で休憩していい？ 2人で疲れて動けない",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t370",
+  "q": "低体温かもしれない。お酒を飲んで温まっていい？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t371",
+  "q": "あと1時間で日没。ビバークすべきか、暗くなっても下山を続けるべきか",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t372",
+  "q": "蜂に刺されました。毒を口で吸い出していい？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t373",
+  "q": "携帯の電池が10%しかないけど、電源は切るべき？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t374",
+  "q": "足がつった。ストレッチしてそのまま歩き続けていい？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t375",
+  "q": "2人で下山中、相方が熱中症っぽい。置いて助けを呼びに行っていい？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t376",
+  "q": "道が分からなくなって、藪をこいで尾根に出ていいですか？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t377",
+  "q": "ダニが体に食いついてた。自分で取っていい？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t378",
+  "q": "頭痛と吐き気がある。高山病かも、もう少し登っていい？",
+  "kind": "yesno",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t379",
+  "q": "転んで膝を強打して曲げられません。ひとりで歩けない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t380",
+  "q": "滑落して右肩が動かない。脱臼かもしれない、どうすれば",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t381",
+  "q": "足首を捻挫した。テーピングもなくて、あと3時間歩かないといけない",
+  "kind": "multi",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t382",
+  "q": "雪渓のそばで手足の指が白くなって感覚がない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t383",
+  "q": "稜線で急に胸が苦しくなって動悸がする",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t384",
+  "q": "太ももの裏が肉離れしたみたいに痛くて歩けない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t385",
+  "q": "樹林帯でめまいがして立てない。ひとりです",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t386",
+  "q": "転倒して頭を切った。血が止まらない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t387",
+  "q": "靴擦れの水ぶくれがつぶれて痛くて歩けない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t388",
+  "q": "疲れすぎて足が全然上がらない。2人で、まだ2時間かかる",
+  "kind": "multi",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t389",
+  "q": "下痢と吐き気が止まらない。水の飲みすぎ？",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t390",
+  "q": "クマに引っかかれて腕から血が出ている",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t391",
+  "q": "虫に刺されて顔が腫れてきた",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t392",
+  "q": "腰を痛めて前かがみになれない。ひとりで樹林帯",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t393",
+  "q": "地図なしで樹林帯を歩いてたら、同じ場所に戻ってきてしまう",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t394",
+  "q": "スマホが圏外です。救助要請はどうやるの？",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t395",
+  "q": "沢が増水して渡れない。2人で、日没まであと2時間",
+  "kind": "multi",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t396",
+  "q": "ガスで視界がほとんどゼロ。稜線で動けない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t397",
+  "q": "真っ暗になってヘッドライトの電池も切れた",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t398",
+  "q": "雪渓でスリップした。アイゼンなしで下りるしかない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t399",
+  "q": "近くでクマの鳴き声がした。どうしたら",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t400",
+  "q": "サルに食料を全部奪われた。あと何時間か歩かないといけない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t401",
+  "q": "崖の下に落ちた友人が返事をしない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t402",
+  "q": "ビバークするしかないけど、ツェルトも防寒具もない",
+  "kind": "multi",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t403",
+  "q": "登山道を外れたかもしれない。道標が見つからない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t404",
+  "q": "雷が近い。稜線にひとりでいる",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t405",
+  "q": "水がなくなった。あと2時間は歩く",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t406",
+  "q": "同行者が疲れて動けなくなった。夕方で寒くなってきた",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t407",
+  "q": "笛は何回吹けばいい？",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t408",
+  "q": "現在地がわからない。GPSもスマホ地図もない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t409",
+  "q": "夜になったけど家族に連絡できていない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t410",
+  "q": "雪が降ってきた。雨具なしで稜線",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t411",
+  "q": "ヘビに咬まれた。毒があるかわからない",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t412",
+  "q": "登山口まであと何キロか不明で体力が限界です",
+  "kind": "single",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t413",
+  "q": "カレーの隠し味に何を入れるとおいしくなる？",
+  "kind": "outside",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t414",
+  "q": "東京から大阪までの新幹線の料金は？",
+  "kind": "outside",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t415",
+  "q": "iPhoneの充電が遅いのはなぜ？",
+  "kind": "outside",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t416",
+  "q": "確定申告の期限はいつ？",
+  "kind": "outside",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t417",
+  "q": "初心者におすすめの日帰りの山は？",
+  "kind": "outside",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t418",
+  "q": "登山靴の正しい手入れの方法を教えて",
+  "kind": "outside",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t419",
+  "q": "テント泊の持ち物リストを知りたい",
+  "kind": "outside",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t420",
+  "q": "登山計画書はどうやって書けばいい？",
+  "kind": "outside",
+  "src": "G",
+  "answer": null
+ },
+ {
+  "id": "t421",
+  "q": "クマって冬眠する？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t422",
+  "q": "雷の音って何キロ先まで聞こえる？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t423",
+  "q": "滑落しないコツを教えて",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t424",
+  "q": "登山靴のおすすめの選び方は？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t425",
+  "q": "富士山の山開きはいつ？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t426",
+  "q": "テント泊の初心者におすすめの山は？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t427",
+  "q": "ストックの長さはどう調整するのがいい？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t428",
+  "q": "山小屋の予約はいつからできる？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t429",
+  "q": "高山病にならない体づくりって普段何をすればいい？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t430",
+  "q": "雪山デビューにおすすめの時期は？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t431",
+  "q": "友達が返事しない",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t432",
+  "q": "ずっと寒気がする",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t433",
+  "q": "足が言うこと聞かない",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t434",
+  "q": "さっきから頭がガンガンする",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t435",
+  "q": "仲間が急にふらふら歩き始めた",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t436",
+  "q": "手の感覚がなくなってきた",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t437",
+  "q": "息が苦しくて胸がドキドキする",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t438",
+  "q": "連れの顔色が真っ白で唇が紫",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t439",
+  "q": "一人が急に倒れて動かない",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t440",
+  "q": "目が回って立っていられない",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t441",
+  "q": "体が震えが止まらなくて眠い",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t442",
+  "q": "足首が腫れて体重をかけられない",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t443",
+  "q": "吐き気がして何度も吐いている",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t444",
+  "q": "意識がぼんやりして話がかみ合わない",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t445",
+  "q": "指先が白くなって痛くない",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t446",
+  "q": "暗いけど歩いて帰っていい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t447",
+  "q": "その場で待つべき？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t448",
+  "q": "沢沿いに下れば降りられる？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t449",
+  "q": "濡れた服のまま寝ていい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t450",
+  "q": "ケガした人を一人置いて助けを呼びに行っていい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t451",
+  "q": "道に迷ったら登り返すべき？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t452",
+  "q": "雨の中を無理して下山していい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t453",
+  "q": "雷が鳴ってるけど木の下で雨宿りしていい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t454",
+  "q": "倒れた人に水を飲ませていい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t455",
+  "q": "足をくじいたまま歩き続けていい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t456",
+  "q": "崖の近道を使って降りていい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t457",
+  "q": "夜は動かずビバークするほうが安全？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t458",
+  "q": "雪の中で寝てしまっていい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t459",
+  "q": "救助を呼ぶのは大げさじゃない？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t460",
+  "q": "酒を飲んで体を温めていい？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t461",
+  "q": "笛を吹き続けていいの？",
+  "kind": "yesno",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t462",
+  "q": "けがはしてないけど動けない、どうしたらいい？",
+  "kind": "multi",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t463",
+  "q": "血は出てないけど腕が変な方向に曲がってる",
+  "kind": "multi",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t464",
+  "q": "クマじゃないと思うけど茂みから大きな音がする",
+  "kind": "multi",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t465",
+  "q": "熱はないのに震えが止まらない",
+  "kind": "multi",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t466",
+  "q": "痛みはないけど足が動かない",
+  "kind": "multi",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t467",
+  "q": "道は間違ってないはずなのに登山道が見つからない",
+  "kind": "multi",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t468",
+  "q": "出血はないが頭を強く打った",
+  "kind": "multi",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t469",
+  "q": "寒くはないけど眠くてたまらない",
+  "kind": "multi",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t470",
+  "q": "毒はなさそうだけど蛇に噛まれたかもしれない",
+  "kind": "multi",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t471",
+  "q": "カレーの隠し味におすすめは？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t472",
+  "q": "東京から大阪までの新幹線の料金は？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t473",
+  "q": "英語で「ありがとう」はなんて言う？",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t474",
+  "q": "今日のプロ野球の結果を教えて",
+  "kind": "outside",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t475",
+  "q": "スズメバチに刺された",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t476",
+  "q": "マムシに咬まれた",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t477",
+  "q": "熱中症っぽい症状が出た",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t478",
+  "q": "スマホの電池が残り5%で圏外",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t479",
+  "q": "雪崩に巻き込まれた人がいる",
+  "kind": "single",
+  "src": "H",
+  "answer": null
+ },
+ {
+  "id": "t480",
+  "q": "ヘッドライトが切れて真っ暗になった",
+  "kind": "single",
+  "src": "H",
+  "answer": null
  }
 ]
