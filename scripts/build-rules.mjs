@@ -43,12 +43,13 @@ export function buildRules() {
   for (const w of dict.ignore) addTerm(w, null, 0);
   for (const [name, c] of Object.entries(dict.concepts)) {
     if (!["situation", "condition", "action"].includes(c.kind)) errors.push(`概念「${name}」の kind が不正: ${c.kind}`);
-    concepts[name] = { name, kind: c.kind, danger: c.danger ?? 0 };
+    concepts[name] = { name, kind: c.kind, danger: c.danger ?? 0, implies: c.implies ?? [] };
     for (const w of c.strong ?? []) addTerm(w, name, 2);
     for (const w of c.weak ?? []) addTerm(w, name, 1);
   }
   // ignore の語は概念の語に上書きされないようにする
   for (const w of dict.ignore) termMap.set(normalizeText(w), { text: normalizeText(w), concept: null, weight: 0 });
+  for (const c of Object.values(concepts)) for (const i of c.implies) if (!concepts[i]) errors.push(`概念「${c.name}」の implies に辞書にない概念: ${i}`);
   const terms = [...termMap.values()].sort((a, b) => b.text.length - a.text.length);
   const intents = { 方法: dict.intents.方法.map(normalizeText), 可否: dict.intents.可否.map(normalizeText) };
 

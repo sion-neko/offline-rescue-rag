@@ -6,7 +6,7 @@
 
 export type ConceptKind = 'situation' | 'condition' | 'action';
 
-export type Concept = { name: string; kind: ConceptKind; danger: number };
+export type Concept = { name: string; kind: ConceptKind; danger: number; /** この概念があれば、あるとみなす概念（「救助を待つ」→ 救助） */ implies: string[] };
 
 /** 辞書の 1 語（正規化ずみ）。concept が null の語は、誤爆を防ぐために先に食わせるだけの語 */
 export type Term = { text: string; concept: string | null; weight: number };
@@ -82,7 +82,13 @@ export function detect(text: string, data: RulesData): { concepts: Detected[]; n
     d.words.push(t.text);
     found.set(t.concept, d);
   }
-  return { concepts: [...found.values()].filter((d) => d.score >= data.threshold), negated };
+  const concepts = [...found.values()].filter((d) => d.score >= data.threshold);
+  for (const c of [...concepts]) {
+    for (const name of data.concepts[c.name]?.implies ?? []) {
+      if (!concepts.some((x) => x.name === name)) concepts.push({ name, score: data.threshold, words: [`(${c.name})`] });
+    }
+  }
+  return { concepts, negated };
 }
 
 export function intentOf(text: string, data: RulesData): '方法' | '可否' {
