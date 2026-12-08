@@ -42,7 +42,7 @@ export function buildRules() {
   };
   for (const w of dict.ignore) addTerm(w, null, 0);
   for (const [name, c] of Object.entries(dict.concepts)) {
-    if (!["situation", "condition", "action"].includes(c.kind)) errors.push(`概念「${name}」の kind が不正: ${c.kind}`);
+    if (!["situation", "condition", "action", "offtopic"].includes(c.kind)) errors.push(`概念「${name}」の kind が不正: ${c.kind}`);
     concepts[name] = { name, kind: c.kind, danger: c.danger ?? 0, implies: c.implies ?? [] };
     for (const w of c.strong ?? []) addTerm(w, name, 2);
     for (const w of c.weak ?? []) addTerm(w, name, 1);
@@ -98,7 +98,7 @@ export function buildRules() {
   const noHit = replies.find((r) => r.when.length === 0);
   if (!noHit) errors.push("「いつ:」が空の返信（該当なし）がない");
 
-  const data = { threshold: dict.threshold, concepts, terms, intents, negation: dict.negation, replies, noHitId: noHit?.id ?? "" };
+  const data = { threshold: dict.threshold, concepts, terms, intents, negation: dict.negation, severeDanger: dict.severeDanger ?? 85, replies, noHitId: noHit?.id ?? "" };
   return { data, errors, warnings };
 }
 

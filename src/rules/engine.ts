@@ -4,7 +4,8 @@
 // データは assets/rag/rules.json（scripts/build-rules.mjs が data/rules・data/replies から作る）。
 // 設計は docs/designs/D-1-rule-tree.md。
 
-export type ConceptKind = 'situation' | 'condition' | 'action';
+/** offtopic＝緊急でない話の印（「何月」「費用」「選び方」）。あれば、命に関わる困りごとがない限り該当なしにする */
+export type ConceptKind = 'situation' | 'condition' | 'action' | 'offtopic';
 
 export type Concept = { name: string; kind: ConceptKind; danger: number; /** この概念があれば、あるとみなす概念（「救助を待つ」→ 救助） */ implies: string[] };
 
@@ -33,6 +34,8 @@ export type RulesData = {
   negation: string;
   replies: Reply[];
   noHitId: string;
+  /** offtopic の印があっても答える、困りごとの危険度の下限 */
+  severeDanger: number;
 };
 
 export type Detected = { name: string; score: number; words: string[] };
@@ -134,6 +137,11 @@ export function route(question: string, data: RulesData): RouteResult {
     .sort((a, b) => b.danger - a.danger)
     .map((c) => c.name);
 
+  const offtopic = concepts.some((c) => data.concepts[c.name]?.kind === 'offtopic');
+  const severe = situations.some((s) => data.concepts[s].danger >= data.severeDanger);
+  if (offtopic && !severe) {
+    return { question, normalized, intent, concepts, negated, replyId: data.noHitId, also: [], via: 'none' };
+  }
   const cands = candidates(have, intent, data);
   const primary = best(cands, situations[0] ?? null, intent, data);
   const base = { question, normalized, intent, concepts, negated };
