@@ -49,10 +49,9 @@
   "kind": "single",
   "src": "A",
   "answer": [
-   "けが",
-   "救助"
+   "体調不良"
   ],
-  "ideal": "要追加: めまいの時の対処",
+  "ideal": null,
   "injury": true
  },
  {
@@ -61,10 +60,9 @@
   "kind": "single",
   "src": "B",
   "answer": [
-   "けが",
-   "救助"
+   "体調不良"
   ],
-  "ideal": "要追加: 目の不調・視界異常の対処",
+  "ideal": null,
   "injury": true
  },
  {
@@ -95,6 +93,7 @@
   "kind": "single",
   "src": "A",
   "answer": [
+   "体調不良",
    "けが"
   ],
   "ideal": "要追加: 足がつった時の対処",
@@ -106,8 +105,8 @@
   "kind": "single",
   "src": "B",
   "answer": [
-   "救助",
-   "けが"
+   "体調不良",
+   "救助"
   ],
   "ideal": "要追加: 胸の痛み・呼吸困難の対処",
   "injury": true
@@ -284,8 +283,8 @@
   "kind": "multi",
   "src": "B",
   "answer": [
-   "低体温",
-   "救助"
+   "救助",
+   "低体温"
   ],
   "ideal": "要追加: 震えが止まった重度低体温の対処",
   "injury": true
@@ -296,6 +295,7 @@
   "kind": "yesno",
   "src": "B",
   "answer": [
+   "体調不良",
    "けが"
   ],
   "ideal": "要追加: 足がつった時の対処",

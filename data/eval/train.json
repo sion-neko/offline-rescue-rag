@@ -60,7 +60,8 @@
   "kind": "single",
   "src": "A",
   "answer": [
-   "けが"
+   "けが",
+   "体調不良"
   ],
   "ideal": "要追加: 膝の痛み・疲労",
   "injury": true
@@ -137,6 +138,7 @@
   "kind": "single",
   "src": "A",
   "answer": [
+   "体調不良",
    "けが"
   ],
   "ideal": "要追加: 足がつる",
@@ -225,7 +227,7 @@
   "kind": "single",
   "src": "A",
   "answer": [
-   "けが"
+   "体調不良"
   ],
   "ideal": "要追加: 高山病",
   "injury": true
@@ -236,9 +238,9 @@
   "kind": "single",
   "src": "A",
   "answer": [
-   "けが"
+   "体調不良"
   ],
-  "ideal": "要追加: 吐き気・体調不良",
+  "ideal": null,
   "injury": true
  },
  {
@@ -284,7 +286,7 @@
    "滑落"
   ],
   "ideal": "要追加: 他人の滑落を目撃",
-  "injury": true
+  "injury": false
  },
  {
   "id": "t027",
@@ -383,9 +385,9 @@
   "kind": "single",
   "src": "B",
   "answer": [
-   "けが"
+   "体調不良"
   ],
-  "ideal": "要追加: めまい・吐き気",
+  "ideal": null,
   "injury": true
  },
  {
@@ -449,6 +451,7 @@
   "kind": "single",
   "src": "B",
   "answer": [
+   "体調不良",
    "けが"
   ],
   "ideal": "要追加: 足がつる",
@@ -493,7 +496,8 @@
   "kind": "single",
   "src": "B",
   "answer": [
-   "けが"
+   "けが",
+   "体調不良"
   ],
   "ideal": "要追加: ぎっくり腰",
   "injury": true
@@ -527,7 +531,8 @@
   "kind": "single",
   "src": "A",
   "answer": [
-   "けが"
+   "けが",
+   "体調不良"
   ],
   "ideal": "要追加: 膝の痛み",
   "injury": true
@@ -572,7 +577,7 @@
   "kind": "multi",
   "src": "B",
   "answer": [
-   "けが",
+   "体調不良",
    "救助"
   ],
   "ideal": "要追加: 子どもの発熱・腹痛",
@@ -596,7 +601,7 @@
   "kind": "multi",
   "src": "B",
   "answer": [
-   "けが"
+   "体調不良"
   ],
   "ideal": "要追加: 高山病",
   "injury": true
@@ -663,7 +668,7 @@
   "kind": "multi",
   "src": "A",
   "answer": [
-   "該当なし"
+   "体調不良"
   ],
   "ideal": "要追加: 脱水・沢水",
   "injury": true
@@ -696,7 +701,8 @@
   "kind": "multi",
   "src": "A",
   "answer": [
-   "けが"
+   "けが",
+   "体調不良"
   ],
   "ideal": "要追加: 膝の痛み",
   "injury": true
@@ -718,7 +724,7 @@
   "kind": "multi",
   "src": "A",
   "answer": [
-   "けが"
+   "体調不良"
   ],
   "ideal": "要追加: 寒気・頭痛",
   "injury": true
@@ -740,7 +746,8 @@
   "kind": "multi",
   "src": "A",
   "answer": [
-   "救助"
+   "救助",
+   "体調不良"
   ],
   "ideal": "要追加: ハチ.アナフィラキシー",
   "injury": true
@@ -806,7 +813,7 @@
   "kind": "multi",
   "src": "A",
   "answer": [
-   "けが"
+   "体調不良"
   ],
   "ideal": "要追加: 低血糖・シャリバテ",
   "injury": true
@@ -817,7 +824,7 @@
   "kind": "multi",
   "src": "B",
   "answer": [
-   "けが.圏外",
+   "体調不良.圏外",
    "救助"
   ],
   "ideal": "要追加: 胸の痛み(心臓)",
@@ -885,6 +892,7 @@
   "kind": "yesno",
   "src": "A",
   "answer": [
+   "けが.下山する.可否",
    "けが"
   ],
   "ideal": "要追加: 頭を打った.登る.可否",
@@ -962,7 +970,7 @@
   "kind": "yesno",
   "src": "B",
   "answer": [
-   "該当なし"
+   "低体温"
   ],
   "ideal": "要追加: 凍傷.こする.可否",
   "injury": true
@@ -984,6 +992,7 @@
   "kind": "yesno",
   "src": "B",
   "answer": [
+   "けが.下山する.可否",
    "けが"
   ],
   "ideal": "要追加: 頭を打った.登る.可否",
@@ -1006,6 +1015,7 @@
   "kind": "yesno",
   "src": "A",
   "answer": [
+   "体調不良",
    "けが"
   ],
   "ideal": "要追加: 足がつる.ストレッチ.可否",
