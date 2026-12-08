@@ -49,7 +49,9 @@
     "web:serve": "node scripts/serve-web.mjs",
     "typecheck": "tsc --noEmit",
     "eas-build-post-install": "bash scripts/download-models.sh",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "rules": "node scripts/build-rules.mjs",
+    "score": "node scripts/score-rules.mjs"
   },
   "private": true,
   "op-sqlite": {

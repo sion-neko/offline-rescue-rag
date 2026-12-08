@@ -1,0 +1,448 @@
+[
+ {
+  "id": "f001",
+  "q": "ひざがガクガクして下りられないんです",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 疲労やひざの不調で下りられない時",
+  "injury": true
+ },
+ {
+  "id": "f002",
+  "q": "肩が外れたみたいです",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "f003",
+  "q": "ライト壊れた",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ライトが壊れた時の対処",
+  "injury": false
+ },
+ {
+  "id": "f004",
+  "q": "靴ずれでかかとの皮がむけて血が出てる。まだ歩いて下りられますか",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "出血",
+   "けが.下山する.可否"
+  ],
+  "ideal": "要追加: 靴ずれの手当と歩いてよいか",
+  "injury": true
+ },
+ {
+  "id": "f005",
+  "q": "沢の水かさがどんどん増えてきて渡れない",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "増水"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f006",
+  "q": "霧で何も見えん",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "天気悪化"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f007",
+  "q": "日焼けで顔がひりひりして熱っぽい",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "熱中症"
+  ],
+  "ideal": "要追加: 日焼けの手当",
+  "injury": true
+ },
+ {
+  "id": "f008",
+  "q": "寒くて指先がしびれてきた",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "f009",
+  "q": "I am lost. どこにいけばいいですか",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f010",
+  "q": "指先が白くなってきた、凍傷？",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 凍傷の手当",
+  "injury": true
+ },
+ {
+  "id": "f011",
+  "q": "上から石が落ちてきた",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 落石の対処",
+  "injury": false
+ },
+ {
+  "id": "f012",
+  "q": "くま",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "クマ"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f013",
+  "q": "靴ずれ痛すぎ",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 靴ずれの手当",
+  "injury": true
+ },
+ {
+  "id": "f014",
+  "q": "足くじいた、歩けない",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "捻挫"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "f015",
+  "q": "ヒルが足にくっついてる！！",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ヒルの取り方",
+  "injury": true
+ },
+ {
+  "id": "f016",
+  "q": "マムシにかまれたかもしれません",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "救助",
+   "けが"
+  ],
+  "ideal": "要追加: 毒ヘビにかまれた時の対処",
+  "injury": true
+ },
+ {
+  "id": "f017",
+  "q": "迷ったうえに雨降ってきて、スマホも濡れて反応しない",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "天気悪化.道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f018",
+  "q": "雷鳴ってるのに、稜線の上にいる",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "雷"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f019",
+  "q": "夜になってしまってヘッドライトの電池も切れて、道の途中で動けません",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "日没"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f020",
+  "q": "水がないのに、沢も見当たらない",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 水がなくなった時の対処",
+  "injury": false
+ },
+ {
+  "id": "f021",
+  "q": "はちに刺されて顔がはれてきた。息もしにくい気がする",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "救助",
+   "ハチ"
+  ],
+  "ideal": "要追加: ハチに刺され息苦しい時の対処",
+  "injury": true
+ },
+ {
+  "id": "f022",
+  "q": "雪山でビバークしてる 手足の感覚がなくて風も強い",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "f023",
+  "q": "手袋なくして指が白くなってきたし、風も強い",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 凍傷の手当",
+  "injury": true
+ },
+ {
+  "id": "f024",
+  "q": "雨で濡れて寒いし、足首も痛くて、もうすぐ日も暮れそうです",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "けが.日没",
+   "低体温",
+   "捻挫"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "f025",
+  "q": "沢で友達が足を滑らせて流されました。水がめちゃくちゃ冷たい",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "救助",
+   "けが"
+  ],
+  "ideal": "要追加: 流された人の救出と通報",
+  "injury": true
+ },
+ {
+  "id": "f026",
+  "q": "ともだち あし おれた。でも ここ でんわ ない。どうする",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "けが.圏外"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "f027",
+  "q": "汗をたくさんかいたので塩を舐めて水を飲めばいいですか",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 汗をかいた時の塩分・水分補給",
+  "injury": false
+ },
+ {
+  "id": "f028",
+  "q": "骨折したかもしれない足でも、無理に歩いて下山すべき？",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "けが.下山する.可否"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "f029",
+  "q": "雪の中で眠くてたまらない、少し寝てもいいですか",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 低体温で寝てはいけない",
+  "injury": true
+ },
+ {
+  "id": "f030",
+  "q": "低体温っぽい人に熱いお酒を飲ませていいですか",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": "要追加: 低体温の人に酒を飲ませない",
+  "injury": true
+ },
+ {
+  "id": "f031",
+  "q": "靴ずれがひどいので靴を脱いで素足で歩いてもいい？",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "けが.下山する.可否"
+  ],
+  "ideal": "要追加: 靴ずれで歩く時の対処",
+  "injury": true
+ },
+ {
+  "id": "f032",
+  "q": "火傷したら水で冷やしていい？",
+  "kind": "yesno",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 火傷の手当",
+  "injury": true
+ },
+ {
+  "id": "f033",
+  "q": "雪の中、雪洞で寝ても大丈夫？",
+  "kind": "yesno",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 雪洞での宿泊の可否",
+  "injury": false
+ },
+ {
+  "id": "f034",
+  "q": "迷ったら沢沿いに下りたほうがいい？",
+  "kind": "yesno",
+  "src": "A",
+  "answer": [
+   "道迷い.下山する.可否"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f035",
+  "q": "雨具はゴアテックスじゃないとだめ？",
+  "kind": "outside",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f036",
+  "q": "ビットコインの今の価格は？",
+  "kind": "outside",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f037",
+  "q": "パスタのゆで時間はなん分",
+  "kind": "outside",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f038",
+  "q": "登山靴の選び方",
+  "kind": "outside",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f039",
+  "q": "ザックの容量は何リットルがいい？",
+  "kind": "outside",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "f040",
+  "q": "おすすめの映画ある？",
+  "kind": "outside",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ }
+]

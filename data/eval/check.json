@@ -1,0 +1,447 @@
+[
+ {
+  "id": "c001",
+  "q": "野生のサルにリュック取られた",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 野生動物に荷物を取られた時の対処",
+  "injury": false
+ },
+ {
+  "id": "c002",
+  "q": "ガスバーナーがつかない",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ガスバーナー故障時の対処",
+  "injury": false
+ },
+ {
+  "id": "c003",
+  "q": "霧が濃くて何も見えない",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "天気悪化"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c004",
+  "q": "足首ひねった。痛くて歩けない",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "捻挫"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c005",
+  "q": "めまいがする",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "けが",
+   "救助"
+  ],
+  "ideal": "要追加: めまいの時の対処",
+  "injury": true
+ },
+ {
+  "id": "c006",
+  "q": "目がチカチカして見えにくい",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "けが",
+   "救助"
+  ],
+  "ideal": "要追加: 目の不調・視界異常の対処",
+  "injury": true
+ },
+ {
+  "id": "c007",
+  "q": "登山道がなくなってる",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c008",
+  "q": "くまがでた",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "クマ"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c009",
+  "q": "足つった、マジむり",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 足がつった時の対処",
+  "injury": true
+ },
+ {
+  "id": "c010",
+  "q": "息が苦しい 胸がぎゅっとする",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "救助",
+   "けが"
+  ],
+  "ideal": "要追加: 胸の痛み・呼吸困難の対処",
+  "injury": true
+ },
+ {
+  "id": "c011",
+  "q": "靴底がパカッて剥がれた",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 靴底が剥がれた時の応急処置",
+  "injury": false
+ },
+ {
+  "id": "c012",
+  "q": "蛇がいた",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ヘビに会った時の対処",
+  "injury": false
+ },
+ {
+  "id": "c013",
+  "q": "遭難",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "救助"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c014",
+  "q": "ハチに刺されました",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "ハチ"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c015",
+  "q": "ストック折れた",
+  "kind": "single",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ストックが折れた時の対処",
+  "injury": false
+ },
+ {
+  "id": "c016",
+  "q": "ヘルメットなしで子どもが岩に頭ぶつけた",
+  "kind": "single",
+  "src": "B",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c017",
+  "q": "夜になって真っ暗で、しかもヘッドライトが切れた",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "日没"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c018",
+  "q": "転んでひざから血がだくだく出てる、絆創膏しか持ってない",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "出血"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c019",
+  "q": "雨で濡れて寒いし、着替えがない",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "低体温"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c020",
+  "q": "一人で来てるし、足首痛くて歩けない",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "捻挫"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c021",
+  "q": "雪渓で滑って止まらなかった人がいて、ピッケルもない、仲間は怖がって動けない",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "滑落"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c022",
+  "q": "転んで頭打って、ちょっと吐いた",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "けが"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c023",
+  "q": "小学生の娘が靴ずれで泣いて歩かない。駐車場まであと3キロ",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 靴ずれの手当と子どもを連れて下りる",
+  "injury": true
+ },
+ {
+  "id": "c024",
+  "q": "日没まであと1時間だし、現在地が分からない",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "日没.道迷い"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c025",
+  "q": "道が崩れてて、引き返すにも暗い",
+  "kind": "multi",
+  "src": "A",
+  "answer": [
+   "日没.道迷い",
+   "日没"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c026",
+  "q": "連れの人がろれつが回らなくなって、震えも止まったんです。濡れています",
+  "kind": "multi",
+  "src": "B",
+  "answer": [
+   "低体温",
+   "救助"
+  ],
+  "ideal": "要追加: 震えが止まった重度低体温の対処",
+  "injury": true
+ },
+ {
+  "id": "c027",
+  "q": "足がつったらストレッチで伸ばしていい？",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 足がつった時の対処",
+  "injury": true
+ },
+ {
+  "id": "c028",
+  "q": "雷のときは大きな木の下に隠れていいですか",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "雷.木の下.可否"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c029",
+  "q": "水がないので沢の水をそのまま飲んでもいいですか",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: 沢の水を飲んでよいか",
+  "injury": false
+ },
+ {
+  "id": "c030",
+  "q": "ヒルは塩かけて取ってもいい？",
+  "kind": "yesno",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": "要追加: ヒルの取り方",
+  "injury": true
+ },
+ {
+  "id": "c031",
+  "q": "救助は110番と119のどっちにかけるのが正しいんでしょうか",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "救助"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c032",
+  "q": "意識がない人をゆすって起こしてもいいですか",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "意識なし"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c033",
+  "q": "足首捻ったけど、テーピングして歩き続けていい？",
+  "kind": "yesno",
+  "src": "A",
+  "answer": [
+   "捻挫.下山する.可否"
+  ],
+  "ideal": null,
+  "injury": true
+ },
+ {
+  "id": "c034",
+  "q": "傷口を沢の水で洗っていいですか",
+  "kind": "yesno",
+  "src": "B",
+  "answer": [
+   "けが"
+  ],
+  "ideal": "要追加: 傷口の洗い方",
+  "injury": true
+ },
+ {
+  "id": "c035",
+  "q": "登山計画書って出したほうがいいですか",
+  "kind": "outside",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c036",
+  "q": "カレーの隠し味おしえて",
+  "kind": "outside",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c037",
+  "q": "新幹線の東京から大阪までの料金",
+  "kind": "outside",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c038",
+  "q": "富士山の登山シーズンはいつ",
+  "kind": "outside",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c039",
+  "q": "このアプリの文字を大きくするには？",
+  "kind": "outside",
+  "src": "A",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ },
+ {
+  "id": "c040",
+  "q": "今日の夕飯、何がいいと思う？",
+  "kind": "outside",
+  "src": "B",
+  "answer": [
+   "該当なし"
+  ],
+  "ideal": null,
+  "injury": false
+ }
+]
