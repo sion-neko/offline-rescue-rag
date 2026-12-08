@@ -51,7 +51,8 @@
     "eas-build-post-install": "bash scripts/download-models.sh",
     "lint": "expo lint",
     "rules": "node scripts/build-rules.mjs",
-    "score": "node scripts/score-rules.mjs"
+    "score": "node scripts/score-rules.mjs",
+    "rule-vectors": "node scripts/build-rule-vectors.mjs"
   },
   "private": true,
   "op-sqlite": {

@@ -51,8 +51,15 @@ export type RouteResult = {
   concepts: Detected[];
   /** 否定されたので数えなかった語 */
   negated: string[];
-  via: 'rule' | 'none';
+  via: 'rule' | 'embed' | 'none';
+  /** 緊急でない話の印があった */
+  offtopic: boolean;
+  /** 埋め込みで探したときの、いちばん近い例の点数 */
+  embedScore?: number;
 };
+
+/** 返信の「例:」のベクトル（scripts/build-rule-vectors.mjs が作る） */
+export type ExampleVectors = { model: string; prefix: string; minScore: number; items: { id: string; text: string; vector: number[] }[] };
 
 /** 全角半角・大文字小文字・カタカナとひらがなの違いをなくし、空白を消す */
 export function normalizeText(s: string): string {
@@ -140,12 +147,12 @@ export function route(question: string, data: RulesData): RouteResult {
   const offtopic = concepts.some((c) => data.concepts[c.name]?.kind === 'offtopic');
   const severe = situations.some((s) => data.concepts[s].danger >= data.severeDanger);
   if (offtopic && !severe) {
-    return { question, normalized, intent, concepts, negated, replyId: data.noHitId, also: [], via: 'none' };
+    return { question, normalized, intent, concepts, negated, replyId: data.noHitId, also: [], via: 'none', offtopic };
   }
   const cands = candidates(have, intent, data);
   const primary = best(cands, situations[0] ?? null, intent, data);
   const base = { question, normalized, intent, concepts, negated };
-  if (!primary) return { ...base, replyId: data.noHitId, also: [], via: 'none' };
+  if (!primary) return { ...base, replyId: data.noHitId, also: [], via: 'none', offtopic };
 
   const also: string[] = [];
   for (const s of situations) {
@@ -158,9 +165,33 @@ export function route(question: string, data: RulesData): RouteResult {
     );
     if (r && r.id !== primary.id && !also.includes(r.id)) also.push(r.id);
   }
-  return { ...base, replyId: primary.id, also, via: 'rule' };
+  return { ...base, replyId: primary.id, also, via: 'rule', offtopic };
 }
 
 export function getReply(id: string, data: RulesData): Reply | undefined {
   return data.replies.find((r) => r.id === id);
+}
+
+/**
+ * ルールで困りごとが 1 つも拾えなかったときだけ、返信の「例:」といちばん近いものを探す。
+ * 緊急でない話の印があるとき・点数が minScore 未満のときは、該当なしのまま。
+ * embed は正規化ずみ（長さ 1）のベクトルを返すこと。
+ */
+export async function routeWithFallback(
+  question: string,
+  data: RulesData,
+  vectors: ExampleVectors | null,
+  embed: ((text: string) => Promise<number[]>) | null,
+): Promise<RouteResult> {
+  const r = route(question, data);
+  if (r.via !== 'none' || r.offtopic || !vectors || !embed) return r;
+  const q = await embed(vectors.prefix + question);
+  let best: { id: string; score: number } | null = null;
+  for (const it of vectors.items) {
+    let s = 0;
+    for (let i = 0; i < q.length; i++) s += q[i] * it.vector[i];
+    if (!best || s > best.score) best = { id: it.id, score: s };
+  }
+  if (!best || best.score < vectors.minScore || best.id === data.noHitId) return { ...r, embedScore: best?.score };
+  return { ...r, replyId: best.id, via: 'embed', embedScore: best.score };
 }
