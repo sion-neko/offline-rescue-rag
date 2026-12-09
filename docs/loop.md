@@ -10,10 +10,12 @@ D-1（`docs/designs/D-1-rule-tree.md`）の辞書と返信文を、200 問で測
 | 返信文 | `data/replies/*.md` | 直す役 |
 | つなぎ・アプリの案内の行 | `data/rules/fixed-lines.json` | 直す役（指示を含む行を入れない） |
 | 出典の台帳 | `docs/sources.md`（取ったファイルは `sources-raw/`、git に入れない） | 直す役 |
-| 質問と正解 | `data/eval/train.json`（120）・`check.json`（40）・`final.json`（40） | 正解を付ける役だけ |
+| 質問と正解 | `data/eval/train.json`（約 1580）・`check.json`（200）・`final.json`（200） | 正解を付ける役だけ |
 | 点数の記録 | `data/eval/history.jsonl` | `npm run score -- --record` |
 
 - 質問は、原本を見ていない Sonnet 2 体が作った（2026-12-08）。種類（single・multi・yesno・outside）ごとに 6:2:2 で分けた
+- 2026-12-09 に、原本を見ていない Haiku・Sonnet・Opus 24 体（1 体 60 問、体ごとにねらいを変える）で約 1440 問を足した。重複を除き、種類と作り手ごとの比をそろえて check・final に 160 問ずつ、残りを train に入れた。`src` は作り手（g01〜g24）
+- このとき、返信を足したので、古い 560 問も含めて全部の正解を付け直した（`docs/loop-labeler-bulk.md`）。train は 1 体、check・final は 2 体が別々に付け、answer に共通の番号があればその共通部分、なければ 3 体目が決めた
 - 正解の形：`answer`＝返して良い返信の番号（先頭がいちばんふさわしい）、`ideal`＝ぴったりの返信がないとき「要追加: …」、`injury`＝けが・体の不調か
 
 ## 役
@@ -64,7 +66,7 @@ D-1（`docs/designs/D-1-rule-tree.md`）の辞書と返信文を、200 問で測
 - train 120 問は 2 周で使い切る。train が 95% を超えたら、原本を見ていない Sonnet に新しい質問を作らせて train に足す（check・final は足さない）。作らせ方は、言い方をずらす・山の言葉を含むが緊急でない・緊急なのに山の言葉がない・打ち消し、など毎回ねらいを変える
 - 正解の付け直しは `docs/loop-labeler.md` をそのまま渡す
 - check の点数を見て、語を 1 つずつ外して原因の語を探すのは許す（中身は見ない）。ただし何度もやると check に合わせることになるので、1 周 1 回まで
-- このクラウド環境は官庁のサイトに届かない（Hugging Face には届く）。資料を足す周は、ネットワークの許可を足すか、手元の PC で回す
+- 2026-12-09 に、このクラウド環境のネットワークに消防庁・環境省（熱中症・本省）・厚労省・JSC・気象庁を足した。ほかの官庁は届かないので、要るときは許可を足す
 
 ## 終わったら
 
