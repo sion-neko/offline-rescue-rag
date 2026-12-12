@@ -8,7 +8,7 @@ const ctx = await model.createContext({ contextSize: 2048 });
 const s = new LlamaChatSession({ contextSequence: ctx.getSequence() });
 console.log("load ms", Date.now() - t0);
 const t1 = Date.now();
-const a = await s.prompt("山で道に迷ったときの鉄則を3つ、短く教えて。", { maxTokens: 200, temperature: 0.2 });
+const a = await s.prompt("山で道に迷ったときの鉄則を3つ、短く教えて。", { maxTokens: 200, temperature: 0.2, budgets: { thoughtTokens: 0 } });
 console.log(a, "\n gen ms", Date.now() - t1);
 const em = await llama.loadModel({ modelPath: root + "embed.gguf" });
 const ec = await em.createEmbeddingContext();

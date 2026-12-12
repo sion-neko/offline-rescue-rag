@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM 試し場</title>
+<style>
+  :root { --bg:#f7f7f5; --panel:#fff; --text:#1d1d1b; --muted:#6b6b66; --line:#deded9; --accent:#2f6f4f; --user:#e8f0eb; --thought:#f1efe8; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#191a19; --panel:#232423; --text:#e9e9e4; --muted:#9a9a93; --line:#3a3b39; --accent:#7fc4a0; --user:#26352d; --thought:#2c2b27; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 system-ui, "Hiragino Sans", "Yu Gothic UI", sans-serif; }
+  .wrap { display:grid; grid-template-columns: 340px 1fr; gap:16px; max-width:1200px; margin:0 auto; padding:16px; height:100vh; }
+  @media (max-width: 800px) { .wrap { grid-template-columns: 1fr; height:auto; } }
+  aside, main { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px; min-height:0; }
+  aside { display:flex; flex-direction:column; gap:10px; overflow:auto; }
+  main { display:flex; flex-direction:column; gap:10px; }
+  label { font-size:12px; color:var(--muted); display:block; margin-bottom:4px; }
+  textarea, input { width:100%; background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:6px; padding:8px; font:inherit; font-size:13px; }
+  textarea { resize:vertical; }
+  .row { display:flex; gap:8px; align-items:center; }
+  .row > div { flex:1; }
+  button { background:var(--accent); color:var(--bg); border:0; border-radius:6px; padding:8px 14px; font:inherit; font-weight:600; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--accent); border:1px solid var(--line); }
+  button:disabled { opacity:.5; cursor:default; }
+  #log { flex:1; overflow:auto; display:flex; flex-direction:column; gap:10px; min-height:200px; }
+  .msg { white-space:pre-wrap; padding:10px 12px; border-radius:8px; }
+  .user { background:var(--user); align-self:flex-end; max-width:85%; }
+  .bot { border:1px solid var(--line); }
+  .thought { background:var(--thought); color:var(--muted); font-size:13px; margin-bottom:6px; padding:6px 8px; border-radius:6px; }
+  .meta { font-size:12px; color:var(--muted); }
+  .hits { font-size:12px; color:var(--muted); white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <div><label>システムプロンプト（空でもよい。変えると会話はリセット）</label><textarea id="system" rows="10"></textarea></div>
+    <div class="row">
+      <div><label>温度</label><input id="temperature" type="number" step="0.1" min="0" max="2"></div>
+      <div><label>最大トークン</label><input id="maxTokens" type="number" step="50"></div>
+    </div>
+    <label class="row" style="font-size:13px;color:var(--text)"><input id="thinking" type="checkbox" style="width:auto"> 考える過程を使う（アプリでは使っていない）</label>
+    <div class="row"><button class="ghost" id="defaults">アプリの設定に戻す</button><button class="ghost" id="reset">会話をリセット</button></div>
+    <hr style="border:0;border-top:1px solid var(--line);width:100%">
+    <div><label>アプリの検索で資料を差し込む（下の入力欄に、アプリと同じ形の文が入る）</label>
+      <div class="row"><input id="q" placeholder="例：足を捻って動けないし圏外"><button class="ghost" id="ctx">差し込む</button></div>
+    </div>
+    <div class="hits" id="hits"></div>
+  </aside>
+  <main>
+    <div id="log"></div>
+    <textarea id="input" rows="5" placeholder="メッセージ（Ctrl+Enter で送信）"></textarea>
+    <div class="row"><span class="meta" id="status">準備完了</span><span style="flex:1"></span><button id="send">送信</button></div>
+  </main>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const log = $("log");
+async function loadDefaults() {
+  const d = await (await fetch("/defaults")).json();
+  $("system").value = d.system; $("temperature").value = d.temperature; $("maxTokens").value = d.maxTokens;
+}
+function add(cls, text) { const el = document.createElement("div"); el.className = "msg " + cls; el.textContent = text; log.append(el); log.scrollTop = log.scrollHeight; return el; }
+let lastSystem = null;
+async function send() {
+  const message = $("input").value.trim();
+  if (!message) return;
+  if (lastSystem !== null && lastSystem !== $("system").value) add("meta", "（システムプロンプトが変わったので、会話をリセットしました）");
+  lastSystem = $("system").value;
+  add("user", message); $("input").value = "";
+  const bot = add("bot", ""); let thought = null; const body = document.createElement("div"); bot.append(body);
+  $("send").disabled = true; $("status").textContent = "生成中…";
+  const res = await fetch("/chat", { method: "POST", body: JSON.stringify({ message, system: $("system").value, temperature: $("temperature").value, maxTokens: $("maxTokens").value, thinking: $("thinking").checked }) });
+  if (!res.ok) { body.textContent = await res.text(); $("send").disabled = false; return; }
+  const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "";
+  for (;;) {
+    const { value, done } = await reader.read(); if (done) break;
+    buf += dec.decode(value, { stream: true });
+    let i; while ((i = buf.indexOf("\n")) >= 0) {
+      const line = buf.slice(0, i); buf = buf.slice(i + 1); if (!line) continue;
+      const c = JSON.parse(line);
+      if (c.kind === "done") $("status").textContent = `${(c.ms / 1000).toFixed(1)} 秒・${c.tokens} チャンク`;
+      else if (c.kind === "text") body.textContent += c.text;
+      else if ($("thinking").checked) { if (!thought) { thought = document.createElement("div"); thought.className = "thought"; bot.prepend(thought); } thought.textContent += c.text; }
+      log.scrollTop = log.scrollHeight;
+    }
+  }
+  $("send").disabled = false;
+}
+$("send").onclick = send;
+$("input").addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) send(); });
+$("reset").onclick = async () => { await fetch("/reset", { method: "POST" }); log.innerHTML = ""; };
+$("defaults").onclick = loadDefaults;
+$("ctx").onclick = async () => {
+  const r = await (await fetch("/context", { method: "POST", body: JSON.stringify({ question: $("q").value }) })).json();
+  $("input").value = r.message; $("hits").textContent = "検索の候補:\n" + r.hits.join("\n");
+};
+loadDefaults();
+</script>
+</body>
+</html>

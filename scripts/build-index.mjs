@@ -4,9 +4,10 @@
 // - 「関連:」がなければ、チャンクどうしの似ている度合いから「関連する資料」を決めておく
 // - 用語集はそのまま入れる
 // 使い方: node scripts/build-index.mjs
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { getLlama } from "node-llama-cpp";
 import { fileURLToPath } from "node:url";
+import { readQa } from "./lib/qa.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const config = JSON.parse(readFileSync(root + "src/rag/config.json", "utf8"));
@@ -16,30 +17,7 @@ const round = (v) => Math.round(v * 1e4) / 1e4;
 const readText = (path) => readFileSync(root + path, "utf8").replace(/\r\n/g, "\n");
 
 // --- QA（原本） ---
-const chunks = [];
-for (const file of readdirSync(root + "data/qa").filter((f) => f.endsWith(".md")).sort()) {
-  const source = file.replace(/\.md$/, "");
-  const body = stripComments(readText("data/qa/" + file));
-  for (const part of body.split(/^## /m).slice(1)) {
-    const [title, ...rest] = part.split("\n");
-    let category = "その他";
-    let aliases = [];
-    let relatedTitles = null;
-    const sentences = rest
-      .map((line) => line.trim())
-      .filter((line) => {
-        const m = line.match(/^分類:\s*(.+)$/);
-        if (m) category = m[1].trim();
-        const a = line.match(/^言い換え:\s*(.+)$/);
-        if (a) aliases = a[1].split(/[,、]/).map((x) => x.trim()).filter(Boolean);
-        const r = line.match(/^関連:\s*(.+)$/);
-        if (r) relatedTitles = r[1].split(/,\s*/).map((x) => x.trim()).filter(Boolean);
-        return line && !m && !a && !r;
-      });
-    if (!sentences.length) continue;
-    chunks.push({ id: `${source}-${chunks.length}`, source, category, title: title.trim(), aliases, text: sentences.join("\n"), sentences, relatedTitles });
-  }
-}
+const chunks = readQa(root);
 
 // 本文の中に、ほかの資料の題名がそのまま入っていたら警告する
 // （題名を一括置換したときに、本文まで書き換えてしまった事故を防ぐ）
@@ -105,7 +83,8 @@ for (const c of chunks) {
     .map((r) => r.id);
 }
 
-const out = { embedModel: config.embedModel, dim: chunks[0].vector.length, chunks, glossary };
+// 原本が空のとき（書き直し中）も、テーブルを作れるように次元はモデルから取る
+const out = { embedModel: config.embedModel, dim: model.embeddingVectorSize, chunks, glossary };
 writeFileSync(root + "assets/rag/index.json", JSON.stringify(out));
 console.log(`wrote ${chunks.length} chunks, ${chunks.reduce((s, c) => s + c.sentences.length, 0)} sentences, ${glossary.length} terms, dim=${out.dim}`);
 for (const c of chunks) console.log(`  ${c.title} → ${c.related.map((id) => chunks.find((o) => o.id === id).title).join(" / ")}`);

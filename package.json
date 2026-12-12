@@ -40,13 +40,19 @@
     "web": "expo start --web",
     "postinstall": "node scripts/copy-wllama-wasm.mjs",
     "models": "bash scripts/download-models.sh",
-    "index": "node scripts/build-index.mjs",
+    "index": "node scripts/build-index.mjs && node scripts/qa-html.mjs",
     "eval": "node scripts/eval-rag.mjs",
+    "ask": "node scripts/ask.mjs",
+    "qa-html": "node scripts/qa-html.mjs",
+    "playground": "node scripts/playground.mjs",
     "web:build": "expo export --platform web",
     "web:serve": "node scripts/serve-web.mjs",
     "typecheck": "tsc --noEmit",
     "eas-build-post-install": "bash scripts/download-models.sh",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "rules": "node scripts/build-rules.mjs",
+    "score": "node scripts/score-rules.mjs",
+    "rule-vectors": "node scripts/build-rule-vectors.mjs"
   },
   "private": true,
   "op-sqlite": {
